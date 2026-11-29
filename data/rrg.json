@@ -4,7 +4,7 @@
   "method": "RRG public approximation",
   "window_weeks": 26,
   "tail_weeks": 8,
-  "updated": "2026-11-28T17:55:09.332353+00:00",
+  "updated": "2026-11-29T02:46:52.735181+00:00",
   "disclaimer": "Approssimazione pubblica: non coincide con gli indicatori proprietari JdK. Dati adjusted close; nessun valore se la serie è insufficiente.",
   "assets": [
     {
@@ -474,6 +474,53 @@
           "date": "2026-11-27",
           "x": 100.97,
           "y": 100.488
+        }
+      ]
+    },
+    {
+      "ticker": "MEEQ.MI",
+      "label": "Equal Weight · Europe",
+      "quadrant": "Leading",
+      "trail": [
+        {
+          "date": "2026-10-09",
+          "x": 97.373,
+          "y": 98.586
+        },
+        {
+          "date": "2026-10-16",
+          "x": 98.02,
+          "y": 99.596
+        },
+        {
+          "date": "2026-10-23",
+          "x": 98.659,
+          "y": 100.625
+        },
+        {
+          "date": "2026-10-30",
+          "x": 99.654,
+          "y": 101.977
+        },
+        {
+          "date": "2026-11-06",
+          "x": 101.01,
+          "y": 102.895
+        },
+        {
+          "date": "2026-11-13",
+          "x": 101.491,
+          "y": 102.474
+        },
+        {
+          "date": "2026-11-20",
+          "x": 101.761,
+          "y": 101.99
+        },
+        {
+          "date": "2026-11-27",
+          "x": 101.582,
+          "y": 101.057
         }
       ]
     },
