@@ -4,7 +4,7 @@
   "method": "RRG public approximation",
   "window_weeks": 26,
   "tail_weeks": 8,
-  "updated": "2026-11-30T03:05:51.915713+00:00",
+  "updated": "2026-11-30T23:05:00.579656+00:00",
   "disclaimer": "Approssimazione pubblica: non coincide con gli indicatori proprietari JdK. Dati adjusted close; nessun valore se la serie è insufficiente.",
   "assets": [
     {
