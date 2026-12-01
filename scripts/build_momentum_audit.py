@@ -118,7 +118,7 @@ def compute(close):
          "universe":UNIVERSE,"missing_tickers":missing,"methodology":"ETF-level proxy. Not an MSCI constituent-level reconstruction; monthly signal uses prior month close and return is shifted one month.",
          "metrics":stats,"annual_returns":annual,"latest_rank":holdings,
          "monthly_returns":[{"date":str(d.date()),**{k:float(v) for k,v in row.items()}} for d,row in perf.iterrows()],
-         "notes":["Adjusted prices (Yahoo Finance). ETF-level universe; survivorship bias and listing history remain.","Rebalance monthly; signals shifted one month to avoid look-ahead.","Risk-free subtraction and official MSCI selection/caps/turnover buffers are not replicated.","MSCI official review is quarterly (since Aug 2025) with conditional volatility-triggered reviews; this proxy is monthly and separately labelled."]}
+         "notes":["Adjusted prices (Yahoo Finance). ETF-level universe; survivorship bias and listing history remain.","Rebalance monthly; signals shifted one month to avoid look-ahead.","Local risk-free subtraction and official MSCI constituent selection/caps/turnover buffers are not replicated.","MSCI official review is quarterly (since Aug 2025) with conditional volatility-triggered reviews; this proxy is monthly and separately labelled."]}
     os.makedirs(os.path.dirname(OUT),exist_ok=True)
     with open(OUT,"w") as f: json.dump(out,f,indent=2,allow_nan=False)
     print("Saved",OUT,"as_of",out["as_of"],"models",len(stats),"tickers_missing",missing)
