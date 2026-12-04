@@ -31,8 +31,10 @@ document.querySelector("#toggles").onchange=e=>{let k=e.target.dataset.name;if(k
 document.querySelector("#ticker").onchange=e=>{asset=feed.assets.find(a=>a.ticker===e.target.value);draw()};
 document.querySelector("#period").onchange=e=>{period=+e.target.value;draw()};
 document.querySelector("#osc").onchange=e=>{osc=e.target.value;draw()};
-document.querySelector("#mode").onclick=()=>{haMode=false;document.querySelector("#mode").classList.add("active");document.querySelector("#ha").classList.remove("active");draw()};
-document.querySelector("#ha").onclick=()=>{haMode=true;document.querySelector("#ha").classList.add("active");document.querySelector("#mode").classList.remove("active");draw()};
+function setChartMode(mode){chartMode=mode;document.querySelector("#mode").classList.toggle("active",mode==="normal");document.querySelector("#ha").classList.toggle("active",mode==="ha");document.querySelector("#overlay").classList.toggle("active",mode==="overlay");draw()}
+document.querySelector("#mode").onclick=()=>setChartMode("normal");
+document.querySelector("#ha").onclick=()=>setChartMode("ha");
+document.querySelector("#overlay").onclick=()=>setChartMode("overlay");
 }
 function load(){fetch("./data/chartdata.json?ts="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Feed OHLC HTTP "+r.status);return r.json()}).then(d=>{if(!Array.isArray(d.assets)||!d.columns)throw Error("Feed JSON non valido: struttura assets/columns assente");feed=d;const cols=d.columns;d.assets.forEach(a=>{if(!Array.isArray(a.rows))return;a.rows=a.rows.map(row=>{let obj={};cols.forEach((k,i)=>obj[k]=row[i]);return obj}).filter(x=>x.date&&Number.isFinite(+x.close)&&+x.close>0).sort((a,b)=>a.date.localeCompare(b.date))});
 const select=document.querySelector("#ticker");select.innerHTML=d.assets.map(a=>'<option value="'+a.ticker+'">'+a.ticker+' · '+a.name+'</option>').join("");
