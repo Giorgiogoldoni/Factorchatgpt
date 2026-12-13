@@ -13,7 +13,7 @@ MAP = {
 }
 COST = 0.001
 PAC_MONTHS = 24
-HORIZONS = [1, 3, 5, 10, 15]
+HORIZONS = [2, 3, 5, 10, 15]
 CAPITAL = 100.0
 
 def first_session_on_or_after(index, date):
