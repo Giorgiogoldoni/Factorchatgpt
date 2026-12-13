@@ -1,0 +1,221 @@
+import csv, json
+from pathlib import Path
+import numpy as np
+import pandas as pd
+import yfinance as yf
+
+# Mapping esplicita ai listing Yahoo Finance del catalogo FactorChatGPT.
+MAP = {
+    "SPEQ":"SPEQ.MI","MWEQ":"MWEQ.MI","MEEQ":"MEEQ.MI","IEWQ":"IEWQ.MI","WELE":"WELE.MI",
+    "IWMO":"IWMO.MI","XDEM":"XDEM.MI","QDVA":"QDVA.DE","IEMO":"IEMO.MI","MCEU":"MCEU.MI",
+    "IWVL":"IWVL.MI","XDEV":"XDEV.MI","IEVL":"IEVL.MI","QDVI":"QDVI.DE","VCEU":"VCEU.MI",
+    "QDVB":"QDVB.DE","XDEQ":"XDEQ.MI","QCEU":"QCEU.MI","IAPD.MI":"IAPD.MI","VHYA.MI":"VHYA.MI"
+}
+COST = 0.001
+PAC_MONTHS = 12
+HORIZONS = [1, 3, 5, 10, 15]
+CAPITAL = 100.0
+
+def first_session_on_or_after(index, date):
+    pos = index.searchsorted(pd.Timestamp(date))
+    return None if pos >= len(index) else index[pos]
+
+def portfolio_path(price, start_pos, horizon_years, pac):
+    idx = price.index
+    start = idx[start_pos]
+    end_target = start + pd.DateOffset(years=horizon_years)
+    end_pos = idx.searchsorted(end_target, side="right") - 1
+    if end_pos <= start_pos:
+        return None
+    dates = idx[start_pos:end_pos + 1]
+    px = price.iloc[start_pos:end_pos + 1].astype(float)
+    if len(px) < 2:
+        return None
+
+    cash = CAPITAL
+    units = 0.0
+    nav = []
+    # Buy & Hold investe subito l'intero capitale; PAC investe 1/12 al mese.
+    if not pac:
+        units = (CAPITAL * (1 - COST)) / float(px.iloc[0])
+        cash = 0.0
+    else:
+        installment = CAPITAL / PAC_MONTHS
+        scheduled = []
+        for month in range(PAC_MONTHS):
+            d = start + pd.DateOffset(months=month)
+            p = idx.searchsorted(d)
+            if p < len(idx) and idx[p] <= dates[-1]:
+                scheduled.append(idx[p])
+        # Se una data mensile cade su un giorno non di borsa, si usa la prima seduta successiva.
+        scheduled = list(dict.fromkeys(scheduled))
+        if len(scheduled) < PAC_MONTHS:
+            return None
+        buys = set(scheduled)
+    for d, p in px.items():
+        if pac and d in buys:
+            amount = installment
+            cash -= amount
+            units += amount * (1 - COST) / float(p)
+        nav.append(units * float(p) + cash)
+    curve = pd.Series(nav, index=dates, dtype=float)
+    peak = curve.cummax()
+    mdd = float((curve / peak - 1).min())
+    final = float(curve.iloc[-1])
+    years = max((dates[-1] - dates[0]).days / 365.25, 0.01)
+    cagr = (final / CAPITAL) ** (1 / years) - 1
+    return {"final_value": final, "cagr": cagr, "maxdd": mdd,
+            "start": dates[0].strftime("%Y-%m-%d"), "end": dates[-1].strftime("%Y-%m-%d")}
+
+def clean_series(s):
+    s = s.dropna().astype(float)
+    s = s[s > 0]
+    # Non cancelliamo anomalie isolate: un prezzo sospetto invalida la serie, da verificare.
+    moves = s.pct_change().abs()
+    bad = moves[moves > 0.25]
+    if len(bad):
+        # Rimuove solo la seduta anomala, come nel controllo già adottato dal laboratorio.
+        s = s.drop(bad.index)
+    return s, [d.strftime("%Y-%m-%d") for d in bad.index]
+
+def main():
+    rows = list(csv.DictReader(open("data/factor_universe.csv", encoding="utf-8-sig")))
+    eligible, excluded = [], []
+    for row in rows:
+        ticker = row["ticker"]
+        status = row.get("verification_status", "").lower()
+        if "da verificare" in status:
+            excluded.append({"ticker": ticker, "name": row["name"], "reason": "Listing/classe indicato come da verificare nel catalogo"})
+            continue
+        symbol = MAP.get(ticker, MAP.get(ticker.split(".")[0]))
+        if not symbol:
+            excluded.append({"ticker": ticker, "name": row["name"], "reason": "Mapping Yahoo Finance non validato"})
+            continue
+        eligible.append((symbol, row))
+
+    symbols = sorted(set(s for s, _ in eligible))
+    raw = yf.download(symbols, period="max", interval="1d", auto_adjust=True,
+                      progress=False, threads=True, group_by="ticker")
+    results = []
+    for symbol, row in eligible:
+        try:
+            if isinstance(raw.columns, pd.MultiIndex):
+                if symbol in raw.columns.get_level_values(0):
+                    s = raw[symbol]["Close"]
+                elif symbol in raw.columns.get_level_values(1):
+                    s = raw["Close"][symbol]
+                else:
+                    raise KeyError(symbol)
+            else:
+                s = raw["Close"]
+            price, anomalies = clean_series(s)
+        except Exception as exc:
+            excluded.append({"ticker": row["ticker"], "name": row["name"], "reason": "Prezzi non disponibili: " + str(exc)[:120]})
+            continue
+        if len(price) < 260:
+            excluded.append({"ticker": row["ticker"], "name": row["name"], "reason": "Meno di 260 sedute valide"})
+            continue
+
+        by_horizon = {}
+        for years in HORIZONS:
+            last_start = price.index[-1] - pd.DateOffset(years=years)
+            month_starts = pd.date_range(price.index[0].normalize(), last_start, freq="MS")
+            cohorts = []
+            for month_start in month_starts:
+                start = first_session_on_or_after(price.index, month_start)
+                if start is None:
+                    continue
+                pos = price.index.get_loc(start)
+                pac_result = portfolio_path(price, pos, years, True)
+                bh_result = portfolio_path(price, pos, years, False)
+                if pac_result and bh_result:
+                    cohorts.append({
+                        "start": pac_result["start"], "end": pac_result["end"],
+                        "pac_cagr": pac_result["cagr"], "buy_hold_cagr": bh_result["cagr"],
+                        "excess_cagr": pac_result["cagr"] - bh_result["cagr"],
+                        "pac_maxdd": pac_result["maxdd"], "buy_hold_maxdd": bh_result["maxdd"],
+                        "pac_final": pac_result["final_value"], "buy_hold_final": bh_result["final_value"]
+                    })
+            if cohorts:
+                df = pd.DataFrame(cohorts)
+                by_horizon[str(years) + "y"] = {
+                    "samples": int(len(df)),
+                    "pac_median_cagr": round(float(df.pac_cagr.median()), 6),
+                    "buy_hold_median_cagr": round(float(df.buy_hold_cagr.median()), 6),
+                    "median_excess_cagr": round(float(df.excess_cagr.median()), 6),
+                    "pac_win_rate": round(float((df.excess_cagr > 0).mean()), 4),
+                    "pac_median_maxdd": round(float(df.pac_maxdd.median()), 6),
+                    "buy_hold_median_maxdd": round(float(df.buy_hold_maxdd.median()), 6),
+                    "pac_median_final_100": round(float(df.pac_final.median()), 4),
+                    "buy_hold_median_final_100": round(float(df.buy_hold_final.median()), 4),
+                    "cohorts": cohorts
+                }
+            else:
+                by_horizon[str(years) + "y"] = None
+
+        if not any(by_horizon.values()):
+            excluded.append({"ticker": row["ticker"], "name": row["name"], "reason": "Nessun orizzonte completo disponibile"})
+            continue
+        results.append({
+            "ticker": row["ticker"], "symbol": symbol, "name": row["name"],
+            "category": row["category"], "geography": row["geography"],
+            "first_date": price.index[0].strftime("%Y-%m-%d"),
+            "last_date": price.index[-1].strftime("%Y-%m-%d"),
+            "observations": int(len(price)), "removed_outlier_sessions": len(anomalies),
+            "outlier_dates": anomalies, "horizons": by_horizon
+        })
+
+    if not results:
+        raise RuntimeError("Nessun ETF con dati sufficienti: non pubblico un feed vuoto.")
+
+    # Aggregati per famiglia: ogni osservazione è una coppia ETF/coorte, non un ETF sintetico.
+    family = {}
+    for category in sorted(set(a["category"] for a in results)):
+        family[category] = {}
+        subset = [a for a in results if a["category"] == category]
+        for h in HORIZONS:
+            key = f"{h}y"
+            vals = [co for a in subset if a["horizons"].get(key) for co in a["horizons"][key]["cohorts"]]
+            if vals:
+                d = pd.DataFrame(vals)
+                family[category][key] = {
+                    "etfs": sum(1 for a in subset if a["horizons"].get(key)),
+                    "samples": len(d),
+                    "pac_median_cagr": round(float(d.pac_cagr.median()), 6),
+                    "buy_hold_median_cagr": round(float(d.buy_hold_cagr.median()), 6),
+                    "median_excess_cagr": round(float(d.excess_cagr.median()), 6),
+                    "pac_win_rate": round(float((d.excess_cagr > 0).mean()), 4),
+                    "pac_median_maxdd": round(float(d.pac_maxdd.median()), 6),
+                    "buy_hold_median_maxdd": round(float(d.buy_hold_maxdd.median()), 6)
+                }
+            else:
+                family[category][key] = None
+
+    output = {
+        "updated": pd.Timestamp.now("UTC").isoformat(),
+        "capital": CAPITAL, "pac_months": PAC_MONTHS, "installments": PAC_MONTHS,
+        "transaction_cost": COST, "cash_return": 0,
+        "methodology": {
+            "comparison": "PAC mensile di 12 rate contro investimento immediato dell'intero capitale; stesso capitale iniziale e stessa data di partenza.",
+            "pac": "12 acquisti mensili uguali, prima rata alla data iniziale; dopo la dodicesima rata il capitale resta investito.",
+            "buy_hold": "100% del capitale investito alla prima seduta disponibile.",
+            "cash": "La liquidità non ancora investita dal PAC rende 0%; nessun rendimento monetario attribuito.",
+            "costs": "Costo ipotetico 0,10% su ogni acquisto; nessuna vendita forzata a fine periodo.",
+            "prices": "Yahoo Finance auto_adjust=True; prezzi della quotazione mappata, valuta locale della quotazione.",
+            "sampling": "Coorti con partenza mensile; statistiche mediane sulle coorti complete. Le coorti sovrapposte non sono indipendenti.",
+            "limitations": "Serie storiche massime disponibili per ciascun ETF; orizzonti 10/15 anni riportati solo se coperti. Le anomalie >25% sono rimosse e conteggiate; mapping/listing non verificati esclusi."
+        },
+        "universe_count": len(rows), "tested_count": len(results), "excluded_count": len(excluded),
+        "horizons": HORIZONS, "assets": results, "families": family, "excluded": excluded
+    }
+    Path("data").mkdir(exist_ok=True)
+    Path("data/pac_analysis.json").write_text(json.dumps(output, ensure_ascii=False, indent=2, allow_nan=False), encoding="utf-8")
+    print(f"PAC analysis: {len(results)}/{len(rows)} ETF testati; {len(excluded)} esclusi.")
+    for a in results:
+        available = ", ".join(k for k,v in a["horizons"].items() if v)
+        print(a["ticker"], a["first_date"], a["last_date"], available)
+    for e in excluded:
+        print("EXCLUDED", e["ticker"], e["reason"])
+
+if __name__ == "__main__":
+    main()
