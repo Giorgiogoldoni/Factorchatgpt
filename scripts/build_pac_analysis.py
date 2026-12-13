@@ -12,12 +12,18 @@ MAP = {
     "QDVB":"QDVB.DE","XDEQ":"XDEQ.MI","QCEU":"QCEU.MI","IAPD.MI":"IAPD.MI","VHYA.MI":"VHYA.MI"
 }
 COST = 0.001
-PAC_MONTHS = 12
+PAC_MONTHS = 24
 HORIZONS = [1, 3, 5, 10, 15]
 CAPITAL = 100.0
 
 def first_session_on_or_after(index, date):
     pos = index.searchsorted(pd.Timestamp(date))
+    return None if pos >= len(index) else index[pos]
+
+def midmonth_session(index, month_date):
+    # Acquisto dal giorno 15: se non è seduta, prima seduta successiva.
+    target = pd.Timestamp(month_date).replace(day=15)
+    pos = index.searchsorted(target)
     return None if pos >= len(index) else index[pos]
 
 def portfolio_path(price, start_pos, horizon_years, pac):
@@ -35,7 +41,7 @@ def portfolio_path(price, start_pos, horizon_years, pac):
     cash = CAPITAL
     units = 0.0
     nav = []
-    # Buy & Hold investe subito l'intero capitale; PAC investe 1/12 al mese.
+    # Buy & Hold investe subito l'intero capitale; PAC investe in 24 rate a metà mese.
     if not pac:
         units = (CAPITAL * (1 - COST)) / float(px.iloc[0])
         cash = 0.0
@@ -44,10 +50,10 @@ def portfolio_path(price, start_pos, horizon_years, pac):
         scheduled = []
         for month in range(PAC_MONTHS):
             d = start + pd.DateOffset(months=month)
-            p = idx.searchsorted(d)
-            if p < len(idx) and idx[p] <= dates[-1]:
-                scheduled.append(idx[p])
-        # Se una data mensile cade su un giorno non di borsa, si usa la prima seduta successiva.
+            buy_date = midmonth_session(idx, d)
+            if buy_date is not None and buy_date <= dates[-1]:
+                scheduled.append(buy_date)
+        # Se il giorno 15 non è di Borsa, si usa la prima seduta successiva.
         scheduled = list(dict.fromkeys(scheduled))
         if len(scheduled) < PAC_MONTHS:
             return None
@@ -116,6 +122,9 @@ def main():
 
         by_horizon = {}
         for years in HORIZONS:
+            if years * 12 < PAC_MONTHS:
+                by_horizon[str(years) + "y"] = None
+                continue
             last_start = price.index[-1] - pd.DateOffset(years=years)
             month_starts = pd.date_range(price.index[0].normalize(), last_start, freq="MS")
             cohorts = []
@@ -191,16 +200,16 @@ def main():
 
     output = {
         "updated": pd.Timestamp.now("UTC").isoformat(),
-        "capital": CAPITAL, "pac_months": PAC_MONTHS, "installments": PAC_MONTHS,
+        "capital": CAPITAL, "pac_months": PAC_MONTHS, "installments": PAC_MONTHS, "purchase_day": 15,
         "transaction_cost": COST, "cash_return": 0,
         "methodology": {
-            "comparison": "PAC mensile di 12 rate contro investimento immediato dell'intero capitale; stesso capitale iniziale e stessa data di partenza.",
-            "pac": "12 acquisti mensili uguali, prima rata alla data iniziale; dopo la dodicesima rata il capitale resta investito.",
+            "comparison": "PAC mensile di 24 rate contro investimento immediato dell'intero capitale; stesso capitale iniziale e stessa coorte di partenza.",
+            "pac": "24 acquisti mensili uguali, ciascuno dal giorno 15 (o prima seduta successiva); nessun acquisto iniziale a inizio mese. Dopo la 24a rata il capitale resta investito.",
             "buy_hold": "100% del capitale investito alla prima seduta disponibile.",
             "cash": "La liquidità non ancora investita dal PAC rende 0%; nessun rendimento monetario attribuito.",
             "costs": "Costo ipotetico 0,10% su ogni acquisto; nessuna vendita forzata a fine periodo.",
             "prices": "Yahoo Finance auto_adjust=True; prezzi della quotazione mappata, valuta locale della quotazione.",
-            "sampling": "Coorti con partenza mensile; statistiche mediane sulle coorti complete. Le coorti sovrapposte non sono indipendenti.",
+            "sampling": "Coorti con partenza mensile; acquisti PAC dal giorno 15; statistiche mediane sulle coorti complete. Le coorti sovrapposte non sono indipendenti.",
             "limitations": "Serie storiche massime disponibili per ciascun ETF; orizzonti 10/15 anni riportati solo se coperti. Le anomalie >25% sono segnalate ma mantenute, in attesa di verifica; mapping/listing non verificati esclusi. Le statistiche per famiglia attribuiscono uguale peso a ciascun ETF, non a ciascuna coorte."
         },
         "universe_count": len(rows), "tested_count": len(results), "excluded_count": len(excluded),
