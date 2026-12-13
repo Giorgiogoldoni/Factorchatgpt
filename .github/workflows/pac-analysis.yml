@@ -1,4 +1,4 @@
-name: PAC vs Buy and Hold
+name: PAC vs Buy and Hold (24 mesi, metà mese)
 on:
   push:
     paths:
