@@ -43,14 +43,18 @@ jobs:
           import json
           from pathlib import Path
           data=json.loads(Path("data/pac_analysis.json").read_text(encoding="utf-8"))
-          assert data["pac_months"] == 24, "PAC feed is not 24 months"
+          assert data["pac_durations"] == [3,6,12,18,24,36], "PAC durations mismatch"
           assert data["purchase_day"] == 15, "PAC purchase day is not the 15th"
           assert data["tested_count"] == len(data["assets"]), "PAC ETF count mismatch"
           assert len(data["assets"]) > 0, "PAC feed has no ETF rows"
+          for asset in data["assets"]:
+              for horizon in asset["horizons"].values():
+                  if horizon:
+                      assert "buy_hold" in horizon and "pac_durations" in horizon
           html=Path("pac.html").read_text(encoding="utf-8")
           js=html.split("<script>",1)[1].split("</script>",1)[0]
           Path("/tmp/pac.js").write_text(js,encoding="utf-8")
-          print("PAC feed validation OK",len(data["assets"]),"ETFs")
+          print("PAC feed validation OK",len(data["assets"]),"ETFs; durations",data["pac_durations"])
           PY
           node --check /tmp/pac.js
       - name: Validate published feed
