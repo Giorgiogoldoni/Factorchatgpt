@@ -70,12 +70,10 @@ def portfolio_path(price, start_pos, horizon_years, pac):
 def clean_series(s):
     s = s.dropna().astype(float)
     s = s[s > 0]
-    # Non cancelliamo anomalie isolate: un prezzo sospetto invalida la serie, da verificare.
+    # Mantiene tutte le osservazioni: non si cancellano sedute per soglie arbitrarie.
+    # Le variazioni >25% sono segnalate per audit ma restano nei calcoli finché verificate.
     moves = s.pct_change().abs()
     bad = moves[moves > 0.25]
-    if len(bad):
-        # Rimuove solo la seduta anomala, come nel controllo già adottato dal laboratorio.
-        s = s.drop(bad.index)
     return s, [d.strftime("%Y-%m-%d") for d in bad.index]
 
 def main():
@@ -112,8 +110,8 @@ def main():
         except Exception as exc:
             excluded.append({"ticker": row["ticker"], "name": row["name"], "reason": "Prezzi non disponibili: " + str(exc)[:120]})
             continue
-        if len(price) < 260:
-            excluded.append({"ticker": row["ticker"], "name": row["name"], "reason": "Meno di 260 sedute valide"})
+        if len(price) < 30:
+            excluded.append({"ticker": row["ticker"], "name": row["name"], "reason": "Meno di 30 sedute valide"})
             continue
 
         by_horizon = {}
@@ -175,18 +173,18 @@ def main():
         subset = [a for a in results if a["category"] == category]
         for h in HORIZONS:
             key = f"{h}y"
-            vals = [co for a in subset if a["horizons"].get(key) for co in a["horizons"][key]["cohorts"]]
-            if vals:
-                d = pd.DataFrame(vals)
+            etf_stats = [a["horizons"][key] for a in subset if a["horizons"].get(key)]
+            if etf_stats:
+                d = pd.DataFrame(etf_stats)
                 family[category][key] = {
-                    "etfs": sum(1 for a in subset if a["horizons"].get(key)),
-                    "samples": len(d),
-                    "pac_median_cagr": round(float(d.pac_cagr.median()), 6),
-                    "buy_hold_median_cagr": round(float(d.buy_hold_cagr.median()), 6),
-                    "median_excess_cagr": round(float(d.excess_cagr.median()), 6),
-                    "pac_win_rate": round(float((d.excess_cagr > 0).mean()), 4),
-                    "pac_median_maxdd": round(float(d.pac_maxdd.median()), 6),
-                    "buy_hold_median_maxdd": round(float(d.buy_hold_maxdd.median()), 6)
+                    "etfs": len(etf_stats),
+                    "samples": int(d.samples.sum()),
+                    "pac_median_cagr": round(float(d.pac_median_cagr.median()), 6),
+                    "buy_hold_median_cagr": round(float(d.buy_hold_median_cagr.median()), 6),
+                    "median_excess_cagr": round(float(d.median_excess_cagr.median()), 6),
+                    "pac_win_rate": round(float(d.pac_win_rate.median()), 4),
+                    "pac_median_maxdd": round(float(d.pac_median_maxdd.median()), 6),
+                    "buy_hold_median_maxdd": round(float(d.buy_hold_median_maxdd.median()), 6)
                 }
             else:
                 family[category][key] = None
@@ -203,7 +201,7 @@ def main():
             "costs": "Costo ipotetico 0,10% su ogni acquisto; nessuna vendita forzata a fine periodo.",
             "prices": "Yahoo Finance auto_adjust=True; prezzi della quotazione mappata, valuta locale della quotazione.",
             "sampling": "Coorti con partenza mensile; statistiche mediane sulle coorti complete. Le coorti sovrapposte non sono indipendenti.",
-            "limitations": "Serie storiche massime disponibili per ciascun ETF; orizzonti 10/15 anni riportati solo se coperti. Le anomalie >25% sono rimosse e conteggiate; mapping/listing non verificati esclusi."
+            "limitations": "Serie storiche massime disponibili per ciascun ETF; orizzonti 10/15 anni riportati solo se coperti. Le anomalie >25% sono segnalate ma mantenute, in attesa di verifica; mapping/listing non verificati esclusi. Le statistiche per famiglia attribuiscono uguale peso a ciascun ETF, non a ciascuna coorte."
         },
         "universe_count": len(rows), "tested_count": len(results), "excluded_count": len(excluded),
         "horizons": HORIZONS, "assets": results, "families": family, "excluded": excluded
