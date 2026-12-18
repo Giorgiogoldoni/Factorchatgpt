@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:24:03.582956+00:00",
+  "updated": "2026-12-18T01:08:03.373515+00:00",
   "benchmark": "SWDA.MI",
   "transaction_cost": 0.001,
   "methodology": {
@@ -13,7 +13,7 @@
       "ticker": "SPEQ.MI",
       "name": "Invesco S&P 500 Equal Weight UCITS ETF Acc",
       "category": "EQUAL_WEIGHT",
-      "last_price": 67.49,
+      "last_price": 66.7,
       "data_quality": {
         "removed_outlier_sessions": 2,
         "dates": [
@@ -26,103 +26,103 @@
         "KAMA Cloud": 0,
         "Ibrida": 0
       },
-      "kama_fast": 67.8617,
-      "kama_slow": 67.8165,
+      "kama_fast": 67.9026,
+      "kama_slow": 67.8188,
       "metrics": {
         "Kamal5": {
           "6m": {
-            "strategy_return": -0.0174,
-            "buy_hold_return": 0.06,
-            "excess": -0.0774,
+            "strategy_return": -0.00379,
+            "buy_hold_return": 0.0621,
+            "excess": -0.06589,
             "strategy_maxdd": -0.06107,
             "buy_hold_maxdd": -0.04612,
-            "exposure": 0.5651
+            "exposure": 0.5656
           },
           "1y": {
-            "strategy_return": 0.06268,
-            "buy_hold_return": 0.21955,
-            "excess": -0.15688,
+            "strategy_return": 0.06161,
+            "buy_hold_return": 0.20637,
+            "excess": -0.14475,
             "strategy_maxdd": -0.06107,
             "buy_hold_maxdd": -0.0514,
-            "exposure": 0.5651
+            "exposure": 0.5656
           },
           "3y": {
-            "strategy_return": 0.09601,
-            "buy_hold_return": 0.427,
-            "excess": -0.33099,
+            "strategy_return": 0.11438,
+            "buy_hold_return": 0.43395,
+            "excess": -0.31956,
             "strategy_maxdd": -0.09717,
             "buy_hold_maxdd": -0.22546,
-            "exposure": 0.5651
+            "exposure": 0.5656
           }
         },
         "KAMA Cloud": {
           "6m": {
-            "strategy_return": 0.00302,
-            "buy_hold_return": 0.06,
-            "excess": -0.05698,
+            "strategy_return": 0.01692,
+            "buy_hold_return": 0.0621,
+            "excess": -0.04519,
             "strategy_maxdd": -0.04326,
             "buy_hold_maxdd": -0.04612,
-            "exposure": 0.4357
+            "exposure": 0.436
           },
           "1y": {
-            "strategy_return": 0.09595,
-            "buy_hold_return": 0.21955,
-            "excess": -0.1236,
+            "strategy_return": 0.09485,
+            "buy_hold_return": 0.20637,
+            "excess": -0.11151,
             "strategy_maxdd": -0.04326,
             "buy_hold_maxdd": -0.0514,
-            "exposure": 0.4357
+            "exposure": 0.436
           },
           "3y": {
-            "strategy_return": 0.01021,
-            "buy_hold_return": 0.427,
-            "excess": -0.41679,
+            "strategy_return": 0.02715,
+            "buy_hold_return": 0.43395,
+            "excess": -0.4068,
             "strategy_maxdd": -0.13738,
             "buy_hold_maxdd": -0.22546,
-            "exposure": 0.4357
+            "exposure": 0.436
           }
         },
         "Ibrida": {
           "6m": {
-            "strategy_return": -0.01856,
-            "buy_hold_return": 0.06,
-            "excess": -0.07856,
+            "strategy_return": -0.00497,
+            "buy_hold_return": 0.0621,
+            "excess": -0.06707,
             "strategy_maxdd": -0.04892,
             "buy_hold_maxdd": -0.04612,
-            "exposure": 0.3717
+            "exposure": 0.372
           },
           "1y": {
-            "strategy_return": 0.05472,
-            "buy_hold_return": 0.21955,
-            "excess": -0.16483,
+            "strategy_return": 0.05366,
+            "buy_hold_return": 0.20637,
+            "excess": -0.1527,
             "strategy_maxdd": -0.04892,
             "buy_hold_maxdd": -0.0514,
-            "exposure": 0.3717
+            "exposure": 0.372
           },
           "3y": {
-            "strategy_return": -0.04388,
-            "buy_hold_return": 0.427,
-            "excess": -0.47088,
+            "strategy_return": -0.02785,
+            "buy_hold_return": 0.43395,
+            "excess": -0.4618,
             "strategy_maxdd": -0.13581,
             "buy_hold_maxdd": -0.22546,
-            "exposure": 0.3717
+            "exposure": 0.372
           }
         },
         "Buy & Hold": {
           "6m": {
-            "strategy_return": 0.06,
-            "buy_hold_return": 0.06,
+            "strategy_return": 0.0621,
+            "buy_hold_return": 0.0621,
             "strategy_maxdd": -0.04612,
             "exposure": 1
           },
           "1y": {
-            "strategy_return": 0.21955,
-            "buy_hold_return": 0.21955,
+            "strategy_return": 0.20637,
+            "buy_hold_return": 0.20637,
             "strategy_maxdd": -0.0514,
             "exposure": 1
           },
           "3y": {
-            "strategy_return": 0.427,
-            "buy_hold_return": 0.427,
+            "strategy_return": 0.43395,
+            "buy_hold_return": 0.43395,
             "strategy_maxdd": -0.22546,
             "exposure": 1
           }
@@ -133,86 +133,86 @@
       "ticker": "MWEQ.MI",
       "name": "Invesco MSCI World Equal Weight UCITS ETF Acc",
       "category": "EQUAL_WEIGHT",
-      "last_price": 6.137,
+      "last_price": 6.033,
       "data_quality": {
         "removed_outlier_sessions": 0,
         "dates": []
       },
       "signals": {
         "Kamal5": 0,
-        "KAMA Cloud": 1,
+        "KAMA Cloud": 0,
         "Ibrida": 0
       },
-      "kama_fast": 6.1267,
-      "kama_slow": 6.0962,
+      "kama_fast": 6.1258,
+      "kama_slow": 6.096,
       "metrics": {
         "Kamal5": {
           "6m": {
-            "strategy_return": -0.01915,
-            "buy_hold_return": 0.05032,
-            "excess": -0.06947,
+            "strategy_return": -0.0151,
+            "buy_hold_return": 0.03678,
+            "excess": -0.05188,
             "strategy_maxdd": -0.05814,
             "buy_hold_maxdd": -0.0499,
-            "exposure": 0.5982
+            "exposure": 0.5993
           },
           "1y": {
-            "strategy_return": 0.05345,
-            "buy_hold_return": 0.1811,
-            "excess": -0.12765,
+            "strategy_return": 0.0524,
+            "buy_hold_return": 0.15975,
+            "excess": -0.10735,
             "strategy_maxdd": -0.05814,
             "buy_hold_maxdd": -0.06708,
-            "exposure": 0.5982
+            "exposure": 0.5993
           },
           "3y": null
         },
         "KAMA Cloud": {
           "6m": {
-            "strategy_return": -0.0231,
-            "buy_hold_return": 0.05032,
-            "excess": -0.07341,
+            "strategy_return": -0.01907,
+            "buy_hold_return": 0.03678,
+            "excess": -0.05585,
             "strategy_maxdd": -0.04637,
             "buy_hold_maxdd": -0.0499,
-            "exposure": 0.5838
+            "exposure": 0.5848
           },
           "1y": {
-            "strategy_return": 0.03252,
-            "buy_hold_return": 0.1811,
-            "excess": -0.14858,
+            "strategy_return": 0.03133,
+            "buy_hold_return": 0.15975,
+            "excess": -0.12842,
             "strategy_maxdd": -0.04637,
             "buy_hold_maxdd": -0.06708,
-            "exposure": 0.5838
+            "exposure": 0.5848
           },
           "3y": null
         },
         "Ibrida": {
           "6m": {
-            "strategy_return": -0.04799,
-            "buy_hold_return": 0.05032,
-            "excess": -0.0983,
+            "strategy_return": -0.04406,
+            "buy_hold_return": 0.03678,
+            "excess": -0.08084,
             "strategy_maxdd": -0.06636,
             "buy_hold_maxdd": -0.0499,
-            "exposure": 0.4739
+            "exposure": 0.4747
           },
           "1y": {
-            "strategy_return": -0.00502,
-            "buy_hold_return": 0.1811,
-            "excess": -0.18612,
+            "strategy_return": -0.00602,
+            "buy_hold_return": 0.15975,
+            "excess": -0.16576,
             "strategy_maxdd": -0.06636,
             "buy_hold_maxdd": -0.06708,
-            "exposure": 0.4739
+            "exposure": 0.4747
           },
           "3y": null
         },
         "Buy & Hold": {
           "6m": {
-            "strategy_return": 0.05032,
-            "buy_hold_return": 0.05032,
+            "strategy_return": 0.03678,
+            "buy_hold_return": 0.03678,
             "strategy_maxdd": -0.0499,
             "exposure": 1
           },
           "1y": {
-            "strategy_return": 0.1811,
-            "buy_hold_return": 0.1811,
+            "strategy_return": 0.15975,
+            "buy_hold_return": 0.15975,
             "strategy_maxdd": -0.06708,
             "exposure": 1
           },
@@ -224,7 +224,7 @@
       "ticker": "MEEQ.MI",
       "name": "Invesco MSCI Europe Equal Weight UCITS ETF Acc",
       "category": "EQUAL_WEIGHT",
-      "last_price": 19.194,
+      "last_price": 19.092,
       "data_quality": {
         "removed_outlier_sessions": 0,
         "dates": []
@@ -234,76 +234,76 @@
         "KAMA Cloud": 0,
         "Ibrida": 0
       },
-      "kama_fast": 19.4526,
-      "kama_slow": 19.4324,
+      "kama_fast": 19.4988,
+      "kama_slow": 19.4376,
       "metrics": {
         "Kamal5": {
           "6m": {
-            "strategy_return": -0.0145,
-            "buy_hold_return": 0.04145,
-            "excess": -0.05596,
+            "strategy_return": -0.01549,
+            "buy_hold_return": 0.03806,
+            "excess": -0.05355,
             "strategy_maxdd": -0.08186,
             "buy_hold_maxdd": -0.0525,
-            "exposure": 0.5568
+            "exposure": 0.558
           },
           "1y": {
-            "strategy_return": 0.06545,
-            "buy_hold_return": 0.14907,
-            "excess": -0.08361,
+            "strategy_return": 0.06673,
+            "buy_hold_return": 0.14433,
+            "excess": -0.0776,
             "strategy_maxdd": -0.08684,
             "buy_hold_maxdd": -0.08724,
-            "exposure": 0.5568
+            "exposure": 0.558
           },
           "3y": null
         },
         "KAMA Cloud": {
           "6m": {
-            "strategy_return": 0.00542,
-            "buy_hold_return": 0.04145,
-            "excess": -0.03604,
+            "strategy_return": 0.00749,
+            "buy_hold_return": 0.03806,
+            "excess": -0.03057,
             "strategy_maxdd": -0.03504,
             "buy_hold_maxdd": -0.0525,
-            "exposure": 0.4944
+            "exposure": 0.4955
           },
           "1y": {
-            "strategy_return": 0.02091,
-            "buy_hold_return": 0.14907,
-            "excess": -0.12816,
+            "strategy_return": 0.02213,
+            "buy_hold_return": 0.14433,
+            "excess": -0.1222,
             "strategy_maxdd": -0.05635,
             "buy_hold_maxdd": -0.08724,
-            "exposure": 0.4944
+            "exposure": 0.4955
           },
           "3y": null
         },
         "Ibrida": {
           "6m": {
-            "strategy_return": -0.02243,
-            "buy_hold_return": 0.04145,
-            "excess": -0.06389,
+            "strategy_return": -0.02341,
+            "buy_hold_return": 0.03806,
+            "excess": -0.06147,
             "strategy_maxdd": -0.04504,
             "buy_hold_maxdd": -0.0525,
-            "exposure": 0.4276
+            "exposure": 0.4286
           },
           "1y": {
-            "strategy_return": -0.00632,
-            "buy_hold_return": 0.14907,
-            "excess": -0.15539,
+            "strategy_return": -0.00513,
+            "buy_hold_return": 0.14433,
+            "excess": -0.14946,
             "strategy_maxdd": -0.06067,
             "buy_hold_maxdd": -0.08724,
-            "exposure": 0.4276
+            "exposure": 0.4286
           },
           "3y": null
         },
         "Buy & Hold": {
           "6m": {
-            "strategy_return": 0.04145,
-            "buy_hold_return": 0.04145,
+            "strategy_return": 0.03806,
+            "buy_hold_return": 0.03806,
             "strategy_maxdd": -0.0525,
             "exposure": 1
           },
           "1y": {
-            "strategy_return": 0.14907,
-            "buy_hold_return": 0.14907,
+            "strategy_return": 0.14433,
+            "buy_hold_return": 0.14433,
             "strategy_maxdd": -0.08724,
             "exposure": 1
           },
@@ -315,113 +315,113 @@
       "ticker": "IEWQ.MI",
       "name": "Invesco NASDAQ-100 Equal Weight UCITS ETF Acc",
       "category": "EQUAL_WEIGHT",
-      "last_price": 7.184,
+      "last_price": 6.925,
       "data_quality": {
         "removed_outlier_sessions": 0,
         "dates": []
       },
       "signals": {
-        "Kamal5": 1,
+        "Kamal5": 0,
         "KAMA Cloud": 0,
         "Ibrida": 0
       },
-      "kama_fast": 7.0184,
-      "kama_slow": 7.024,
+      "kama_fast": 7.0165,
+      "kama_slow": 7.0211,
       "metrics": {
         "Kamal5": {
           "6m": {
-            "strategy_return": -0.02779,
-            "buy_hold_return": 0.00842,
-            "excess": -0.03622,
+            "strategy_return": -0.02134,
+            "buy_hold_return": -0.02148,
+            "excess": 0.00014,
             "strategy_maxdd": -0.08667,
             "buy_hold_maxdd": -0.10949,
-            "exposure": 0.5726
+            "exposure": 0.5733
           },
           "1y": {
             "strategy_return": 0.09659,
-            "buy_hold_return": 0.22385,
-            "excess": -0.12726,
+            "buy_hold_return": 0.18013,
+            "excess": -0.08354,
             "strategy_maxdd": -0.08667,
             "buy_hold_maxdd": -0.10949,
-            "exposure": 0.5726
+            "exposure": 0.5733
           },
           "3y": {
             "strategy_return": 0.10808,
-            "buy_hold_return": 0.40697,
-            "excess": -0.29889,
+            "buy_hold_return": 0.35625,
+            "excess": -0.24817,
             "strategy_maxdd": -0.18081,
             "buy_hold_maxdd": -0.25603,
-            "exposure": 0.5726
+            "exposure": 0.5733
           }
         },
         "KAMA Cloud": {
           "6m": {
             "strategy_return": -0.09508,
-            "buy_hold_return": 0.00842,
-            "excess": -0.1035,
+            "buy_hold_return": -0.02148,
+            "excess": -0.0736,
             "strategy_maxdd": -0.09508,
             "buy_hold_maxdd": -0.10949,
-            "exposure": 0.3797
+            "exposure": 0.3802
           },
           "1y": {
             "strategy_return": -0.05783,
-            "buy_hold_return": 0.22385,
-            "excess": -0.28168,
+            "buy_hold_return": 0.18013,
+            "excess": -0.23796,
             "strategy_maxdd": -0.11821,
             "buy_hold_maxdd": -0.10949,
-            "exposure": 0.3797
+            "exposure": 0.3802
           },
           "3y": {
             "strategy_return": -0.1043,
-            "buy_hold_return": 0.40697,
-            "excess": -0.51127,
+            "buy_hold_return": 0.35625,
+            "excess": -0.46054,
             "strategy_maxdd": -0.14264,
             "buy_hold_maxdd": -0.25603,
-            "exposure": 0.3797
+            "exposure": 0.3802
           }
         },
         "Ibrida": {
           "6m": {
             "strategy_return": -0.07845,
-            "buy_hold_return": 0.00842,
-            "excess": -0.08687,
+            "buy_hold_return": -0.02148,
+            "excess": -0.05697,
             "strategy_maxdd": -0.07845,
             "buy_hold_maxdd": -0.10949,
-            "exposure": 0.326
+            "exposure": 0.3264
           },
           "1y": {
             "strategy_return": -0.03231,
-            "buy_hold_return": 0.22385,
-            "excess": -0.25616,
+            "buy_hold_return": 0.18013,
+            "excess": -0.21244,
             "strategy_maxdd": -0.08826,
             "buy_hold_maxdd": -0.10949,
-            "exposure": 0.326
+            "exposure": 0.3264
           },
           "3y": {
             "strategy_return": -0.08418,
-            "buy_hold_return": 0.40697,
-            "excess": -0.49115,
+            "buy_hold_return": 0.35625,
+            "excess": -0.44043,
             "strategy_maxdd": -0.10254,
             "buy_hold_maxdd": -0.25603,
-            "exposure": 0.326
+            "exposure": 0.3264
           }
         },
         "Buy & Hold": {
           "6m": {
-            "strategy_return": 0.00842,
-            "buy_hold_return": 0.00842,
+            "strategy_return": -0.02148,
+            "buy_hold_return": -0.02148,
             "strategy_maxdd": -0.10949,
             "exposure": 1
           },
           "1y": {
-            "strategy_return": 0.22385,
-            "buy_hold_return": 0.22385,
+            "strategy_return": 0.18013,
+            "buy_hold_return": 0.18013,
             "strategy_maxdd": -0.10949,
             "exposure": 1
           },
           "3y": {
-            "strategy_return": 0.40697,
-            "buy_hold_return": 0.40697,
+            "strategy_return": 0.35625,
+            "buy_hold_return": 0.35625,
             "strategy_maxdd": -0.25603,
             "exposure": 1
           }
@@ -432,113 +432,113 @@
       "ticker": "IWMO.MI",
       "name": "iShares Edge MSCI World Momentum Factor UCITS ETF",
       "category": "MOMENTUM",
-      "last_price": 92.82,
+      "last_price": 90.11,
       "data_quality": {
         "removed_outlier_sessions": 0,
         "dates": []
       },
       "signals": {
-        "Kamal5": 1,
+        "Kamal5": 0,
         "KAMA Cloud": 0,
         "Ibrida": 0
       },
-      "kama_fast": 91.9578,
-      "kama_slow": 92.6652,
+      "kama_fast": 91.9261,
+      "kama_slow": 92.6636,
       "metrics": {
         "Kamal5": {
           "6m": {
-            "strategy_return": -0.162,
-            "buy_hold_return": -0.12177,
-            "excess": -0.04023,
+            "strategy_return": -0.16303,
+            "buy_hold_return": -0.14846,
+            "excess": -0.01457,
             "strategy_maxdd": -0.17888,
             "buy_hold_maxdd": -0.22702,
-            "exposure": 0.565
+            "exposure": 0.5655
           },
           "1y": {
             "strategy_return": -0.06154,
-            "buy_hold_return": 0.15808,
-            "excess": -0.21962,
+            "buy_hold_return": 0.11137,
+            "excess": -0.17291,
             "strategy_maxdd": -0.18899,
             "buy_hold_maxdd": -0.22815,
-            "exposure": 0.565
+            "exposure": 0.5655
           },
           "3y": {
-            "strategy_return": 0.15085,
-            "buy_hold_return": 0.66882,
-            "excess": -0.51798,
+            "strategy_return": 0.15271,
+            "buy_hold_return": 0.62273,
+            "excess": -0.47001,
             "strategy_maxdd": -0.18899,
             "buy_hold_maxdd": -0.23446,
-            "exposure": 0.565
+            "exposure": 0.5655
           }
         },
         "KAMA Cloud": {
           "6m": {
-            "strategy_return": -0.08512,
-            "buy_hold_return": -0.12177,
-            "excess": 0.03665,
+            "strategy_return": -0.08625,
+            "buy_hold_return": -0.14846,
+            "excess": 0.06221,
             "strategy_maxdd": -0.11021,
             "buy_hold_maxdd": -0.22702,
-            "exposure": 0.42
+            "exposure": 0.4203
           },
           "1y": {
             "strategy_return": -0.07948,
-            "buy_hold_return": 0.15808,
-            "excess": -0.23756,
+            "buy_hold_return": 0.11137,
+            "excess": -0.19085,
             "strategy_maxdd": -0.1266,
             "buy_hold_maxdd": -0.22815,
-            "exposure": 0.42
+            "exposure": 0.4203
           },
           "3y": {
-            "strategy_return": 0.00592,
-            "buy_hold_return": 0.66882,
-            "excess": -0.6629,
+            "strategy_return": 0.00755,
+            "buy_hold_return": 0.62273,
+            "excess": -0.61518,
             "strategy_maxdd": -0.15983,
             "buy_hold_maxdd": -0.23446,
-            "exposure": 0.42
+            "exposure": 0.4203
           }
         },
         "Ibrida": {
           "6m": {
-            "strategy_return": -0.05445,
-            "buy_hold_return": -0.12177,
-            "excess": 0.06732,
+            "strategy_return": -0.05562,
+            "buy_hold_return": -0.14846,
+            "excess": 0.09284,
             "strategy_maxdd": -0.08899,
             "buy_hold_maxdd": -0.22702,
-            "exposure": 0.3586
+            "exposure": 0.3588
           },
           "1y": {
             "strategy_return": -0.03109,
-            "buy_hold_return": 0.15808,
-            "excess": -0.18917,
+            "buy_hold_return": 0.11137,
+            "excess": -0.14246,
             "strategy_maxdd": -0.10697,
             "buy_hold_maxdd": -0.22815,
-            "exposure": 0.3586
+            "exposure": 0.3588
           },
           "3y": {
-            "strategy_return": 0.04291,
-            "buy_hold_return": 0.66882,
-            "excess": -0.62591,
+            "strategy_return": 0.0446,
+            "buy_hold_return": 0.62273,
+            "excess": -0.57813,
             "strategy_maxdd": -0.11451,
             "buy_hold_maxdd": -0.23446,
-            "exposure": 0.3586
+            "exposure": 0.3588
           }
         },
         "Buy & Hold": {
           "6m": {
-            "strategy_return": -0.12177,
-            "buy_hold_return": -0.12177,
+            "strategy_return": -0.14846,
+            "buy_hold_return": -0.14846,
             "strategy_maxdd": -0.22702,
             "exposure": 1
           },
           "1y": {
-            "strategy_return": 0.15808,
-            "buy_hold_return": 0.15808,
+            "strategy_return": 0.11137,
+            "buy_hold_return": 0.11137,
             "strategy_maxdd": -0.22815,
             "exposure": 1
           },
           "3y": {
-            "strategy_return": 0.66882,
-            "buy_hold_return": 0.66882,
+            "strategy_return": 0.62273,
+            "buy_hold_return": 0.62273,
             "strategy_maxdd": -0.23446,
             "exposure": 1
           }
@@ -549,113 +549,113 @@
       "ticker": "XDEM.MI",
       "name": "Xtrackers MSCI World Momentum UCITS ETF 1C",
       "category": "MOMENTUM",
-      "last_price": 78.02,
+      "last_price": 75.81,
       "data_quality": {
         "removed_outlier_sessions": 0,
         "dates": []
       },
       "signals": {
-        "Kamal5": 1,
+        "Kamal5": 0,
         "KAMA Cloud": 0,
         "Ibrida": 0
       },
-      "kama_fast": 77.3954,
+      "kama_fast": 77.3702,
       "kama_slow": 78.0181,
       "metrics": {
         "Kamal5": {
           "6m": {
-            "strategy_return": -0.13189,
-            "buy_hold_return": -0.12238,
-            "excess": -0.0095,
+            "strategy_return": -0.13442,
+            "buy_hold_return": -0.14973,
+            "excess": 0.01531,
             "strategy_maxdd": -0.16063,
             "buy_hold_maxdd": -0.22719,
-            "exposure": 0.5634
+            "exposure": 0.5639
           },
           "1y": {
             "strategy_return": -0.02555,
-            "buy_hold_return": 0.15414,
-            "excess": -0.17969,
+            "buy_hold_return": 0.10947,
+            "excess": -0.13502,
             "strategy_maxdd": -0.16118,
             "buy_hold_maxdd": -0.22769,
-            "exposure": 0.5634
+            "exposure": 0.5639
           },
           "3y": {
-            "strategy_return": 0.18283,
-            "buy_hold_return": 0.66656,
-            "excess": -0.48373,
+            "strategy_return": 0.18651,
+            "buy_hold_return": 0.62438,
+            "excess": -0.43788,
             "strategy_maxdd": -0.16118,
             "buy_hold_maxdd": -0.23395,
-            "exposure": 0.5634
+            "exposure": 0.5639
           }
         },
         "KAMA Cloud": {
           "6m": {
-            "strategy_return": -0.095,
-            "buy_hold_return": -0.12238,
-            "excess": 0.02739,
+            "strategy_return": -0.09764,
+            "buy_hold_return": -0.14973,
+            "excess": 0.05209,
             "strategy_maxdd": -0.12081,
             "buy_hold_maxdd": -0.22719,
-            "exposure": 0.4066
+            "exposure": 0.4069
           },
           "1y": {
             "strategy_return": -0.0854,
-            "buy_hold_return": 0.15414,
-            "excess": -0.23954,
+            "buy_hold_return": 0.10947,
+            "excess": -0.19487,
             "strategy_maxdd": -0.13283,
             "buy_hold_maxdd": -0.22769,
-            "exposure": 0.4066
+            "exposure": 0.4069
           },
           "3y": {
-            "strategy_return": 0.01574,
-            "buy_hold_return": 0.66656,
-            "excess": -0.65082,
+            "strategy_return": 0.01889,
+            "buy_hold_return": 0.62438,
+            "excess": -0.60549,
             "strategy_maxdd": -0.16447,
             "buy_hold_maxdd": -0.23395,
-            "exposure": 0.4066
+            "exposure": 0.4069
           }
         },
         "Ibrida": {
           "6m": {
-            "strategy_return": -0.0342,
-            "buy_hold_return": -0.12238,
-            "excess": 0.08818,
+            "strategy_return": -0.03702,
+            "buy_hold_return": -0.14973,
+            "excess": 0.11271,
             "strategy_maxdd": -0.08149,
             "buy_hold_maxdd": -0.22719,
-            "exposure": 0.3404
+            "exposure": 0.3407
           },
           "1y": {
             "strategy_return": -0.00658,
-            "buy_hold_return": 0.15414,
-            "excess": -0.16073,
+            "buy_hold_return": 0.10947,
+            "excess": -0.11605,
             "strategy_maxdd": -0.09889,
             "buy_hold_maxdd": -0.22769,
-            "exposure": 0.3404
+            "exposure": 0.3407
           },
           "3y": {
-            "strategy_return": 0.03912,
-            "buy_hold_return": 0.66656,
-            "excess": -0.62744,
+            "strategy_return": 0.04234,
+            "buy_hold_return": 0.62438,
+            "excess": -0.58204,
             "strategy_maxdd": -0.14213,
             "buy_hold_maxdd": -0.23395,
-            "exposure": 0.3404
+            "exposure": 0.3407
           }
         },
         "Buy & Hold": {
           "6m": {
-            "strategy_return": -0.12238,
-            "buy_hold_return": -0.12238,
+            "strategy_return": -0.14973,
+            "buy_hold_return": -0.14973,
             "strategy_maxdd": -0.22719,
             "exposure": 1
           },
           "1y": {
-            "strategy_return": 0.15414,
-            "buy_hold_return": 0.15414,
+            "strategy_return": 0.10947,
+            "buy_hold_return": 0.10947,
             "strategy_maxdd": -0.22769,
             "exposure": 1
           },
           "3y": {
-            "strategy_return": 0.66656,
-            "buy_hold_return": 0.66656,
+            "strategy_return": 0.62438,
+            "buy_hold_return": 0.62438,
             "strategy_maxdd": -0.23395,
             "exposure": 1
           }
@@ -666,113 +666,113 @@
       "ticker": "QDVA.DE",
       "name": "iShares Edge MSCI USA Momentum Factor UCITS ETF",
       "category": "MOMENTUM",
-      "last_price": 16.974,
+      "last_price": 16.508,
       "data_quality": {
         "removed_outlier_sessions": 0,
         "dates": []
       },
       "signals": {
-        "Kamal5": 1,
+        "Kamal5": 0,
         "KAMA Cloud": 0,
         "Ibrida": 0
       },
-      "kama_fast": 16.7114,
-      "kama_slow": 16.8349,
+      "kama_fast": 16.7051,
+      "kama_slow": 16.8328,
       "metrics": {
         "Kamal5": {
           "6m": {
-            "strategy_return": -0.23036,
-            "buy_hold_return": -0.16876,
-            "excess": -0.0616,
+            "strategy_return": -0.2279,
+            "buy_hold_return": -0.189,
+            "excess": -0.03891,
             "strategy_maxdd": -0.24311,
             "buy_hold_maxdd": -0.2948,
-            "exposure": 0.5287
+            "exposure": 0.5291
           },
           "1y": {
             "strategy_return": -0.10558,
-            "buy_hold_return": 0.18716,
-            "excess": -0.29274,
+            "buy_hold_return": 0.13707,
+            "excess": -0.24265,
             "strategy_maxdd": -0.2542,
             "buy_hold_maxdd": -0.2948,
-            "exposure": 0.5287
+            "exposure": 0.5291
           },
           "3y": {
-            "strategy_return": 0.05451,
-            "buy_hold_return": 0.68527,
-            "excess": -0.63075,
+            "strategy_return": 0.04435,
+            "buy_hold_return": 0.62321,
+            "excess": -0.57885,
             "strategy_maxdd": -0.2542,
             "buy_hold_maxdd": -0.2948,
-            "exposure": 0.5287
+            "exposure": 0.5291
           }
         },
         "KAMA Cloud": {
           "6m": {
-            "strategy_return": -0.03122,
-            "buy_hold_return": -0.16876,
-            "excess": 0.13753,
+            "strategy_return": -0.02813,
+            "buy_hold_return": -0.189,
+            "excess": 0.16087,
             "strategy_maxdd": -0.06482,
             "buy_hold_maxdd": -0.2948,
-            "exposure": 0.3559
+            "exposure": 0.3561
           },
           "1y": {
             "strategy_return": 0.04354,
-            "buy_hold_return": 0.18716,
-            "excess": -0.14362,
+            "buy_hold_return": 0.13707,
+            "excess": -0.09353,
             "strategy_maxdd": -0.06952,
             "buy_hold_maxdd": -0.2948,
-            "exposure": 0.3559
+            "exposure": 0.3561
           },
           "3y": {
-            "strategy_return": 0.01629,
-            "buy_hold_return": 0.68527,
-            "excess": -0.66898,
+            "strategy_return": 0.00649,
+            "buy_hold_return": 0.62321,
+            "excess": -0.61671,
             "strategy_maxdd": -0.20262,
             "buy_hold_maxdd": -0.2948,
-            "exposure": 0.3559
+            "exposure": 0.3561
           }
         },
         "Ibrida": {
           "6m": {
-            "strategy_return": -0.06312,
-            "buy_hold_return": -0.16876,
-            "excess": 0.10563,
+            "strategy_return": -0.06013,
+            "buy_hold_return": -0.189,
+            "excess": 0.12886,
             "strategy_maxdd": -0.08633,
             "buy_hold_maxdd": -0.2948,
-            "exposure": 0.2922
+            "exposure": 0.2925
           },
           "1y": {
             "strategy_return": -0.00736,
-            "buy_hold_return": 0.18716,
-            "excess": -0.19452,
+            "buy_hold_return": 0.13707,
+            "excess": -0.14443,
             "strategy_maxdd": -0.12232,
             "buy_hold_maxdd": -0.2948,
-            "exposure": 0.2922
+            "exposure": 0.2925
           },
           "3y": {
-            "strategy_return": -0.00147,
-            "buy_hold_return": 0.68527,
-            "excess": -0.68674,
+            "strategy_return": -0.01109,
+            "buy_hold_return": 0.62321,
+            "excess": -0.6343,
             "strategy_maxdd": -0.13099,
             "buy_hold_maxdd": -0.2948,
-            "exposure": 0.2922
+            "exposure": 0.2925
           }
         },
         "Buy & Hold": {
           "6m": {
-            "strategy_return": -0.16876,
-            "buy_hold_return": -0.16876,
+            "strategy_return": -0.189,
+            "buy_hold_return": -0.189,
             "strategy_maxdd": -0.2948,
             "exposure": 1
           },
           "1y": {
-            "strategy_return": 0.18716,
-            "buy_hold_return": 0.18716,
+            "strategy_return": 0.13707,
+            "buy_hold_return": 0.13707,
             "strategy_maxdd": -0.2948,
             "exposure": 1
           },
           "3y": {
-            "strategy_return": 0.68527,
-            "buy_hold_return": 0.68527,
+            "strategy_return": 0.62321,
+            "buy_hold_return": 0.62321,
             "strategy_maxdd": -0.2948,
             "exposure": 1
           }
@@ -783,7 +783,7 @@
       "ticker": "IEMO.MI",
       "name": "iShares Edge MSCI Europe Momentum Factor UCITS ETF",
       "category": "MOMENTUM",
-      "last_price": 14.88,
+      "last_price": 14.686,
       "data_quality": {
         "removed_outlier_sessions": 0,
         "dates": []
@@ -793,103 +793,103 @@
         "KAMA Cloud": 0,
         "Ibrida": 0
       },
-      "kama_fast": 14.9971,
-      "kama_slow": 15.3842,
+      "kama_fast": 15.0186,
+      "kama_slow": 15.3955,
       "metrics": {
         "Kamal5": {
           "6m": {
-            "strategy_return": -0.12799,
-            "buy_hold_return": -0.05512,
-            "excess": -0.07287,
+            "strategy_return": -0.13338,
+            "buy_hold_return": -0.0732,
+            "excess": -0.06017,
             "strategy_maxdd": -0.13262,
             "buy_hold_maxdd": -0.09452,
-            "exposure": 0.5737
+            "exposure": 0.5741
           },
           "1y": {
-            "strategy_return": -0.09342,
-            "buy_hold_return": 0.05025,
-            "excess": -0.14367,
+            "strategy_return": -0.09495,
+            "buy_hold_return": 0.03481,
+            "excess": -0.12976,
             "strategy_maxdd": -0.1667,
             "buy_hold_maxdd": -0.1159,
-            "exposure": 0.5737
+            "exposure": 0.5741
           },
           "3y": {
             "strategy_return": 0.02407,
-            "buy_hold_return": 0.56073,
-            "excess": -0.53666,
+            "buy_hold_return": 0.54916,
+            "excess": -0.52509,
             "strategy_maxdd": -0.1667,
             "buy_hold_maxdd": -0.15899,
-            "exposure": 0.5737
+            "exposure": 0.5741
           }
         },
         "KAMA Cloud": {
           "6m": {
-            "strategy_return": -0.10979,
-            "buy_hold_return": -0.05512,
-            "excess": -0.05467,
+            "strategy_return": -0.1153,
+            "buy_hold_return": -0.0732,
+            "excess": -0.04209,
             "strategy_maxdd": -0.13163,
             "buy_hold_maxdd": -0.09452,
-            "exposure": 0.424
+            "exposure": 0.4243
           },
           "1y": {
-            "strategy_return": -0.17405,
-            "buy_hold_return": 0.05025,
-            "excess": -0.22431,
+            "strategy_return": -0.17545,
+            "buy_hold_return": 0.03481,
+            "excess": -0.21026,
             "strategy_maxdd": -0.24082,
             "buy_hold_maxdd": -0.1159,
-            "exposure": 0.424
+            "exposure": 0.4243
           },
           "3y": {
-            "strategy_return": -0.09079,
-            "buy_hold_return": 0.56073,
-            "excess": -0.65152,
+            "strategy_return": -0.08561,
+            "buy_hold_return": 0.54916,
+            "excess": -0.63477,
             "strategy_maxdd": -0.24082,
             "buy_hold_maxdd": -0.15899,
-            "exposure": 0.424
+            "exposure": 0.4243
           }
         },
         "Ibrida": {
           "6m": {
-            "strategy_return": -0.12362,
-            "buy_hold_return": -0.05512,
-            "excess": -0.0685,
+            "strategy_return": -0.12904,
+            "buy_hold_return": -0.0732,
+            "excess": -0.05583,
             "strategy_maxdd": -0.12827,
             "buy_hold_maxdd": -0.09452,
-            "exposure": 0.3578
+            "exposure": 0.358
           },
           "1y": {
-            "strategy_return": -0.16255,
-            "buy_hold_return": 0.05025,
-            "excess": -0.2128,
+            "strategy_return": -0.16396,
+            "buy_hold_return": 0.03481,
+            "excess": -0.19877,
             "strategy_maxdd": -0.23024,
             "buy_hold_maxdd": -0.1159,
-            "exposure": 0.3578
+            "exposure": 0.358
           },
           "3y": {
             "strategy_return": -0.09193,
-            "buy_hold_return": 0.56073,
-            "excess": -0.65266,
+            "buy_hold_return": 0.54916,
+            "excess": -0.64109,
             "strategy_maxdd": -0.23024,
             "buy_hold_maxdd": -0.15899,
-            "exposure": 0.3578
+            "exposure": 0.358
           }
         },
         "Buy & Hold": {
           "6m": {
-            "strategy_return": -0.05512,
-            "buy_hold_return": -0.05512,
+            "strategy_return": -0.0732,
+            "buy_hold_return": -0.0732,
             "strategy_maxdd": -0.09452,
             "exposure": 1
           },
           "1y": {
-            "strategy_return": 0.05025,
-            "buy_hold_return": 0.05025,
+            "strategy_return": 0.03481,
+            "buy_hold_return": 0.03481,
             "strategy_maxdd": -0.1159,
             "exposure": 1
           },
           "3y": {
-            "strategy_return": 0.56073,
-            "buy_hold_return": 0.56073,
+            "strategy_return": 0.54916,
+            "buy_hold_return": 0.54916,
             "strategy_maxdd": -0.15899,
             "exposure": 1
           }
@@ -900,113 +900,113 @@
       "ticker": "IWVL.MI",
       "name": "iShares Edge MSCI World Value Factor UCITS ETF",
       "category": "VALUE",
-      "last_price": 69.33,
+      "last_price": 67.69,
       "data_quality": {
         "removed_outlier_sessions": 0,
         "dates": []
       },
       "signals": {
-        "Kamal5": 1,
+        "Kamal5": 0,
         "KAMA Cloud": 0,
         "Ibrida": 0
       },
-      "kama_fast": 68.5463,
-      "kama_slow": 68.5495,
+      "kama_fast": 68.5267,
+      "kama_slow": 68.543,
       "metrics": {
         "Kamal5": {
           "6m": {
-            "strategy_return": -0.07533,
-            "buy_hold_return": 0.0,
-            "excess": -0.07533,
+            "strategy_return": -0.07625,
+            "buy_hold_return": -0.02716,
+            "excess": -0.04909,
             "strategy_maxdd": -0.08748,
             "buy_hold_maxdd": -0.10623,
-            "exposure": 0.6036
+            "exposure": 0.6041
           },
           "1y": {
-            "strategy_return": 0.15765,
-            "buy_hold_return": 0.38438,
-            "excess": -0.22674,
+            "strategy_return": 0.15649,
+            "buy_hold_return": 0.34573,
+            "excess": -0.18923,
             "strategy_maxdd": -0.09924,
             "buy_hold_maxdd": -0.10623,
-            "exposure": 0.6036
+            "exposure": 0.6041
           },
           "3y": {
-            "strategy_return": 0.41175,
-            "buy_hold_return": 0.90023,
-            "excess": -0.48848,
+            "strategy_return": 0.41194,
+            "buy_hold_return": 0.85554,
+            "excess": -0.44359,
             "strategy_maxdd": -0.09924,
             "buy_hold_maxdd": -0.17734,
-            "exposure": 0.6036
+            "exposure": 0.6041
           }
         },
         "KAMA Cloud": {
           "6m": {
-            "strategy_return": -0.05518,
-            "buy_hold_return": 0.0,
-            "excess": -0.05518,
+            "strategy_return": -0.05858,
+            "buy_hold_return": -0.02716,
+            "excess": -0.03142,
             "strategy_maxdd": -0.07402,
             "buy_hold_maxdd": -0.10623,
-            "exposure": 0.4933
+            "exposure": 0.4937
           },
           "1y": {
-            "strategy_return": 0.16164,
-            "buy_hold_return": 0.38438,
-            "excess": -0.22274,
+            "strategy_return": 0.16048,
+            "buy_hold_return": 0.34573,
+            "excess": -0.18525,
             "strategy_maxdd": -0.07896,
             "buy_hold_maxdd": -0.10623,
-            "exposure": 0.4933
+            "exposure": 0.4937
           },
           "3y": {
-            "strategy_return": 0.22338,
-            "buy_hold_return": 0.90023,
-            "excess": -0.67686,
+            "strategy_return": 0.22354,
+            "buy_hold_return": 0.85554,
+            "excess": -0.63199,
             "strategy_maxdd": -0.11475,
             "buy_hold_maxdd": -0.17734,
-            "exposure": 0.4933
+            "exposure": 0.4937
           }
         },
         "Ibrida": {
           "6m": {
-            "strategy_return": -0.02365,
-            "buy_hold_return": 0.0,
-            "excess": -0.02365,
+            "strategy_return": -0.02462,
+            "buy_hold_return": -0.02716,
+            "excess": 0.00254,
             "strategy_maxdd": -0.04529,
             "buy_hold_maxdd": -0.10623,
-            "exposure": 0.4129
+            "exposure": 0.4132
           },
           "1y": {
-            "strategy_return": 0.1708,
-            "buy_hold_return": 0.38438,
-            "excess": -0.21358,
+            "strategy_return": 0.16963,
+            "buy_hold_return": 0.34573,
+            "excess": -0.1761,
             "strategy_maxdd": -0.04943,
             "buy_hold_maxdd": -0.10623,
-            "exposure": 0.4129
+            "exposure": 0.4132
           },
           "3y": {
-            "strategy_return": 0.25538,
-            "buy_hold_return": 0.90023,
-            "excess": -0.64485,
+            "strategy_return": 0.25556,
+            "buy_hold_return": 0.85554,
+            "excess": -0.59998,
             "strategy_maxdd": -0.04943,
             "buy_hold_maxdd": -0.17734,
-            "exposure": 0.4129
+            "exposure": 0.4132
           }
         },
         "Buy & Hold": {
           "6m": {
-            "strategy_return": 0.0,
-            "buy_hold_return": 0.0,
+            "strategy_return": -0.02716,
+            "buy_hold_return": -0.02716,
             "strategy_maxdd": -0.10623,
             "exposure": 1
           },
           "1y": {
-            "strategy_return": 0.38438,
-            "buy_hold_return": 0.38438,
+            "strategy_return": 0.34573,
+            "buy_hold_return": 0.34573,
             "strategy_maxdd": -0.10623,
             "exposure": 1
           },
           "3y": {
-            "strategy_return": 0.90023,
-            "buy_hold_return": 0.90023,
+            "strategy_return": 0.85554,
+            "buy_hold_return": 0.85554,
             "strategy_maxdd": -0.17734,
             "exposure": 1
           }
@@ -1017,113 +1017,113 @@
       "ticker": "XDEV.MI",
       "name": "Xtrackers MSCI World Value UCITS ETF 1C",
       "category": "VALUE",
-      "last_price": 71.73,
+      "last_price": 70.12,
       "data_quality": {
         "removed_outlier_sessions": 0,
         "dates": []
       },
       "signals": {
-        "Kamal5": 1,
+        "Kamal5": 0,
         "KAMA Cloud": 0,
         "Ibrida": 0
       },
-      "kama_fast": 70.998,
-      "kama_slow": 71.0348,
+      "kama_fast": 70.9783,
+      "kama_slow": 71.0295,
       "metrics": {
         "Kamal5": {
           "6m": {
-            "strategy_return": -0.10021,
-            "buy_hold_return": 0.00154,
-            "excess": -0.10175,
-            "strategy_maxdd": -0.10276,
+            "strategy_return": -0.10496,
+            "buy_hold_return": -0.02611,
+            "excess": -0.07885,
+            "strategy_maxdd": -0.10366,
             "buy_hold_maxdd": -0.1063,
-            "exposure": 0.6147
+            "exposure": 0.6151
           },
           "1y": {
-            "strategy_return": 0.16462,
-            "buy_hold_return": 0.39173,
-            "excess": -0.22712,
+            "strategy_return": 0.16345,
+            "buy_hold_return": 0.35498,
+            "excess": -0.19152,
             "strategy_maxdd": -0.12623,
             "buy_hold_maxdd": -0.1063,
-            "exposure": 0.6147
+            "exposure": 0.6151
           },
           "3y": {
-            "strategy_return": 0.37229,
-            "buy_hold_return": 0.91,
-            "excess": -0.53771,
+            "strategy_return": 0.37302,
+            "buy_hold_return": 0.86812,
+            "excess": -0.4951,
             "strategy_maxdd": -0.12623,
             "buy_hold_maxdd": -0.17802,
-            "exposure": 0.6147
+            "exposure": 0.6151
           }
         },
         "KAMA Cloud": {
           "6m": {
-            "strategy_return": -0.06357,
-            "buy_hold_return": 0.00154,
-            "excess": -0.06511,
+            "strategy_return": -0.06851,
+            "buy_hold_return": -0.02611,
+            "excess": -0.0424,
             "strategy_maxdd": -0.08428,
             "buy_hold_maxdd": -0.1063,
-            "exposure": 0.5004
+            "exposure": 0.5008
           },
           "1y": {
-            "strategy_return": 0.1454,
-            "buy_hold_return": 0.39173,
-            "excess": -0.24633,
+            "strategy_return": 0.14426,
+            "buy_hold_return": 0.35498,
+            "excess": -0.21072,
             "strategy_maxdd": -0.08715,
             "buy_hold_maxdd": -0.1063,
-            "exposure": 0.5004
+            "exposure": 0.5008
           },
           "3y": {
-            "strategy_return": 0.18124,
-            "buy_hold_return": 0.91,
-            "excess": -0.72876,
+            "strategy_return": 0.18187,
+            "buy_hold_return": 0.86812,
+            "excess": -0.68625,
             "strategy_maxdd": -0.11342,
             "buy_hold_maxdd": -0.17802,
-            "exposure": 0.5004
+            "exposure": 0.5008
           }
         },
         "Ibrida": {
           "6m": {
-            "strategy_return": -0.03442,
-            "buy_hold_return": 0.00154,
-            "excess": -0.03595,
+            "strategy_return": -0.03951,
+            "buy_hold_return": -0.02611,
+            "excess": -0.0134,
             "strategy_maxdd": -0.05492,
             "buy_hold_maxdd": -0.1063,
-            "exposure": 0.4224
+            "exposure": 0.4227
           },
           "1y": {
-            "strategy_return": 0.17251,
-            "buy_hold_return": 0.39173,
-            "excess": -0.21922,
+            "strategy_return": 0.17134,
+            "buy_hold_return": 0.35498,
+            "excess": -0.18364,
             "strategy_maxdd": -0.05873,
             "buy_hold_maxdd": -0.1063,
-            "exposure": 0.4224
+            "exposure": 0.4227
           },
           "3y": {
-            "strategy_return": 0.18555,
-            "buy_hold_return": 0.91,
-            "excess": -0.72445,
+            "strategy_return": 0.18618,
+            "buy_hold_return": 0.86812,
+            "excess": -0.68194,
             "strategy_maxdd": -0.0742,
             "buy_hold_maxdd": -0.17802,
-            "exposure": 0.4224
+            "exposure": 0.4227
           }
         },
         "Buy & Hold": {
           "6m": {
-            "strategy_return": 0.00154,
-            "buy_hold_return": 0.00154,
+            "strategy_return": -0.02611,
+            "buy_hold_return": -0.02611,
             "strategy_maxdd": -0.1063,
             "exposure": 1
           },
           "1y": {
-            "strategy_return": 0.39173,
-            "buy_hold_return": 0.39173,
+            "strategy_return": 0.35498,
+            "buy_hold_return": 0.35498,
             "strategy_maxdd": -0.1063,
             "exposure": 1
           },
           "3y": {
-            "strategy_return": 0.91,
-            "buy_hold_return": 0.91,
+            "strategy_return": 0.86812,
+            "buy_hold_return": 0.86812,
             "strategy_maxdd": -0.17802,
             "exposure": 1
           }
@@ -1134,7 +1134,7 @@
       "ticker": "IEVL.MI",
       "name": "iShares Edge MSCI Europe Value Factor UCITS ETF",
       "category": "VALUE",
-      "last_price": 13.508,
+      "last_price": 13.402,
       "data_quality": {
         "removed_outlier_sessions": 0,
         "dates": []
@@ -1144,103 +1144,103 @@
         "KAMA Cloud": 0,
         "Ibrida": 0
       },
-      "kama_fast": 13.6875,
-      "kama_slow": 13.7024,
+      "kama_fast": 13.7223,
+      "kama_slow": 13.7057,
       "metrics": {
         "Kamal5": {
           "6m": {
-            "strategy_return": -0.04683,
-            "buy_hold_return": -0.00662,
-            "excess": -0.04021,
+            "strategy_return": -0.04809,
+            "buy_hold_return": -0.01572,
+            "excess": -0.03237,
             "strategy_maxdd": -0.09923,
             "buy_hold_maxdd": -0.06911,
-            "exposure": 0.5839
+            "exposure": 0.5844
           },
           "1y": {
-            "strategy_return": 0.064,
-            "buy_hold_return": 0.1575,
-            "excess": -0.0935,
+            "strategy_return": 0.06491,
+            "buy_hold_return": 0.1494,
+            "excess": -0.08449,
             "strategy_maxdd": -0.11643,
             "buy_hold_maxdd": -0.0985,
-            "exposure": 0.5839
+            "exposure": 0.5844
           },
           "3y": {
-            "strategy_return": 0.44525,
-            "buy_hold_return": 0.7062,
-            "excess": -0.26096,
+            "strategy_return": 0.44946,
+            "buy_hold_return": 0.69775,
+            "excess": -0.24829,
             "strategy_maxdd": -0.11643,
             "buy_hold_maxdd": -0.17524,
-            "exposure": 0.5839
+            "exposure": 0.5844
           }
         },
         "KAMA Cloud": {
           "6m": {
-            "strategy_return": -0.0025,
-            "buy_hold_return": -0.00662,
-            "excess": 0.00412,
+            "strategy_return": -0.00382,
+            "buy_hold_return": -0.01572,
+            "excess": 0.0119,
             "strategy_maxdd": -0.05604,
             "buy_hold_maxdd": -0.06911,
-            "exposure": 0.4649
+            "exposure": 0.4653
           },
           "1y": {
-            "strategy_return": 0.03892,
-            "buy_hold_return": 0.1575,
-            "excess": -0.11858,
+            "strategy_return": 0.03981,
+            "buy_hold_return": 0.1494,
+            "excess": -0.10959,
             "strategy_maxdd": -0.05604,
             "buy_hold_maxdd": -0.0985,
-            "exposure": 0.4649
+            "exposure": 0.4653
           },
           "3y": {
-            "strategy_return": 0.29214,
-            "buy_hold_return": 0.7062,
-            "excess": -0.41406,
+            "strategy_return": 0.2959,
+            "buy_hold_return": 0.69775,
+            "excess": -0.40184,
             "strategy_maxdd": -0.06062,
             "buy_hold_maxdd": -0.17524,
-            "exposure": 0.4649
+            "exposure": 0.4653
           }
         },
         "Ibrida": {
           "6m": {
-            "strategy_return": -0.06276,
-            "buy_hold_return": -0.00662,
-            "excess": -0.05614,
+            "strategy_return": -0.064,
+            "buy_hold_return": -0.01572,
+            "excess": -0.04828,
             "strategy_maxdd": -0.08877,
             "buy_hold_maxdd": -0.06911,
-            "exposure": 0.3893
+            "exposure": 0.3896
           },
           "1y": {
-            "strategy_return": -0.03355,
-            "buy_hold_return": 0.1575,
-            "excess": -0.19105,
+            "strategy_return": -0.03272,
+            "buy_hold_return": 0.1494,
+            "excess": -0.18212,
             "strategy_maxdd": -0.10617,
             "buy_hold_maxdd": -0.0985,
-            "exposure": 0.3893
+            "exposure": 0.3896
           },
           "3y": {
-            "strategy_return": 0.1778,
-            "buy_hold_return": 0.7062,
-            "excess": -0.5284,
+            "strategy_return": 0.18123,
+            "buy_hold_return": 0.69775,
+            "excess": -0.51651,
             "strategy_maxdd": -0.10617,
             "buy_hold_maxdd": -0.17524,
-            "exposure": 0.3893
+            "exposure": 0.3896
           }
         },
         "Buy & Hold": {
           "6m": {
-            "strategy_return": -0.00662,
-            "buy_hold_return": -0.00662,
+            "strategy_return": -0.01572,
+            "buy_hold_return": -0.01572,
             "strategy_maxdd": -0.06911,
             "exposure": 1
           },
           "1y": {
-            "strategy_return": 0.1575,
-            "buy_hold_return": 0.1575,
+            "strategy_return": 0.1494,
+            "buy_hold_return": 0.1494,
             "strategy_maxdd": -0.0985,
             "exposure": 1
           },
           "3y": {
-            "strategy_return": 0.7062,
-            "buy_hold_return": 0.7062,
+            "strategy_return": 0.69775,
+            "buy_hold_return": 0.69775,
             "strategy_maxdd": -0.17524,
             "exposure": 1
           }
@@ -1251,7 +1251,7 @@
       "ticker": "IWQU.MI",
       "name": "iShares Edge MSCI World Quality Factor UCITS ETF",
       "category": "QUALITY",
-      "last_price": 78.88,
+      "last_price": 77.07,
       "data_quality": {
         "removed_outlier_sessions": 0,
         "dates": []
@@ -1261,221 +1261,104 @@
         "KAMA Cloud": 0,
         "Ibrida": 0
       },
-      "kama_fast": 78.3667,
-      "kama_slow": 79.7552,
+      "kama_fast": 78.3229,
+      "kama_slow": 79.763,
       "metrics": {
         "Kamal5": {
           "6m": {
-            "strategy_return": -0.0298,
-            "buy_hold_return": 0.03967,
-            "excess": -0.06947,
+            "strategy_return": -0.03077,
+            "buy_hold_return": 0.02351,
+            "excess": -0.05427,
             "strategy_maxdd": -0.07175,
             "buy_hold_maxdd": -0.05851,
-            "exposure": 0.5902
+            "exposure": 0.5907
           },
           "1y": {
             "strategy_return": 0.04995,
-            "buy_hold_return": 0.17784,
-            "excess": -0.12789,
+            "buy_hold_return": 0.14756,
+            "excess": -0.09761,
             "strategy_maxdd": -0.07175,
             "buy_hold_maxdd": -0.06331,
-            "exposure": 0.5902
+            "exposure": 0.5907
           },
           "3y": {
-            "strategy_return": 0.19612,
-            "buy_hold_return": 0.46726,
-            "excess": -0.27114,
+            "strategy_return": 0.19857,
+            "buy_hold_return": 0.43653,
+            "excess": -0.23796,
             "strategy_maxdd": -0.09663,
             "buy_hold_maxdd": -0.206,
-            "exposure": 0.5902
+            "exposure": 0.5907
           }
         },
         "KAMA Cloud": {
           "6m": {
-            "strategy_return": -0.05926,
-            "buy_hold_return": 0.03967,
-            "excess": -0.09893,
+            "strategy_return": -0.05214,
+            "buy_hold_return": 0.02351,
+            "excess": -0.07564,
             "strategy_maxdd": -0.0912,
             "buy_hold_maxdd": -0.05851,
-            "exposure": 0.4657
+            "exposure": 0.4661
           },
           "1y": {
             "strategy_return": -0.02184,
-            "buy_hold_return": 0.17784,
-            "excess": -0.19968,
+            "buy_hold_return": 0.14756,
+            "excess": -0.1694,
             "strategy_maxdd": -0.0912,
             "buy_hold_maxdd": -0.06331,
-            "exposure": 0.4657
+            "exposure": 0.4661
           },
           "3y": {
-            "strategy_return": 0.00597,
-            "buy_hold_return": 0.46726,
-            "excess": -0.4613,
+            "strategy_return": 0.00803,
+            "buy_hold_return": 0.43653,
+            "excess": -0.4285,
             "strategy_maxdd": -0.09209,
             "buy_hold_maxdd": -0.206,
-            "exposure": 0.4657
+            "exposure": 0.4661
           }
         },
         "Ibrida": {
           "6m": {
-            "strategy_return": -0.06338,
-            "buy_hold_return": 0.03967,
-            "excess": -0.10305,
+            "strategy_return": -0.06432,
+            "buy_hold_return": 0.02351,
+            "excess": -0.08782,
             "strategy_maxdd": -0.08573,
             "buy_hold_maxdd": -0.05851,
-            "exposure": 0.3995
+            "exposure": 0.3998
           },
           "1y": {
             "strategy_return": -0.03456,
-            "buy_hold_return": 0.17784,
-            "excess": -0.2124,
+            "buy_hold_return": 0.14756,
+            "excess": -0.18212,
             "strategy_maxdd": -0.08846,
             "buy_hold_maxdd": -0.06331,
-            "exposure": 0.3995
+            "exposure": 0.3998
           },
           "3y": {
-            "strategy_return": 0.01665,
-            "buy_hold_return": 0.46726,
-            "excess": -0.45061,
+            "strategy_return": 0.01873,
+            "buy_hold_return": 0.43653,
+            "excess": -0.4178,
             "strategy_maxdd": -0.08846,
             "buy_hold_maxdd": -0.206,
-            "exposure": 0.3995
+            "exposure": 0.3998
           }
         },
         "Buy & Hold": {
           "6m": {
-            "strategy_return": 0.03967,
-            "buy_hold_return": 0.03967,
+            "strategy_return": 0.02351,
+            "buy_hold_return": 0.02351,
             "strategy_maxdd": -0.05851,
             "exposure": 1
           },
           "1y": {
-            "strategy_return": 0.17784,
-            "buy_hold_return": 0.17784,
+            "strategy_return": 0.14756,
+            "buy_hold_return": 0.14756,
             "strategy_maxdd": -0.06331,
             "exposure": 1
           },
           "3y": {
-            "strategy_return": 0.46726,
-            "buy_hold_return": 0.46726,
+            "strategy_return": 0.43653,
+            "buy_hold_return": 0.43653,
             "strategy_maxdd": -0.206,
-            "exposure": 1
-          }
-        }
-      }
-    },
-    {
-      "ticker": "IEQU.MI",
-      "name": "iShares Edge MSCI Europe Quality Factor UCITS ETF",
-      "category": "QUALITY",
-      "last_price": 12.352,
-      "data_quality": {
-        "removed_outlier_sessions": 0,
-        "dates": []
-      },
-      "signals": {
-        "Kamal5": 0,
-        "KAMA Cloud": 0,
-        "Ibrida": 0
-      },
-      "kama_fast": 12.457,
-      "kama_slow": 12.4151,
-      "metrics": {
-        "Kamal5": {
-          "6m": {
-            "strategy_return": -0.01306,
-            "buy_hold_return": 0.03694,
-            "excess": -0.05,
-            "strategy_maxdd": -0.04705,
-            "buy_hold_maxdd": -0.04967,
-            "exposure": 0.5611
-          },
-          "1y": {
-            "strategy_return": -0.04853,
-            "buy_hold_return": 0.13321,
-            "excess": -0.18174,
-            "strategy_maxdd": -0.10534,
-            "buy_hold_maxdd": -0.08514,
-            "exposure": 0.5611
-          },
-          "3y": {
-            "strategy_return": -0.03442,
-            "buy_hold_return": 0.27419,
-            "excess": -0.30861,
-            "strategy_maxdd": -0.10534,
-            "buy_hold_maxdd": -0.1478,
-            "exposure": 0.5611
-          }
-        },
-        "KAMA Cloud": {
-          "6m": {
-            "strategy_return": -0.00577,
-            "buy_hold_return": 0.03694,
-            "excess": -0.04271,
-            "strategy_maxdd": -0.04305,
-            "buy_hold_maxdd": -0.04967,
-            "exposure": 0.4035
-          },
-          "1y": {
-            "strategy_return": -0.03024,
-            "buy_hold_return": 0.13321,
-            "excess": -0.16345,
-            "strategy_maxdd": -0.08936,
-            "buy_hold_maxdd": -0.08514,
-            "exposure": 0.4035
-          },
-          "3y": {
-            "strategy_return": -0.04907,
-            "buy_hold_return": 0.27419,
-            "excess": -0.32326,
-            "strategy_maxdd": -0.10195,
-            "buy_hold_maxdd": -0.1478,
-            "exposure": 0.4035
-          }
-        },
-        "Ibrida": {
-          "6m": {
-            "strategy_return": -0.05459,
-            "buy_hold_return": 0.03694,
-            "excess": -0.09153,
-            "strategy_maxdd": -0.07643,
-            "buy_hold_maxdd": -0.04967,
-            "exposure": 0.3381
-          },
-          "1y": {
-            "strategy_return": -0.0732,
-            "buy_hold_return": 0.13321,
-            "excess": -0.20641,
-            "strategy_maxdd": -0.11831,
-            "buy_hold_maxdd": -0.08514,
-            "exposure": 0.3381
-          },
-          "3y": {
-            "strategy_return": -0.08922,
-            "buy_hold_return": 0.27419,
-            "excess": -0.36341,
-            "strategy_maxdd": -0.11831,
-            "buy_hold_maxdd": -0.1478,
-            "exposure": 0.3381
-          }
-        },
-        "Buy & Hold": {
-          "6m": {
-            "strategy_return": 0.03694,
-            "buy_hold_return": 0.03694,
-            "strategy_maxdd": -0.04967,
-            "exposure": 1
-          },
-          "1y": {
-            "strategy_return": 0.13321,
-            "buy_hold_return": 0.13321,
-            "strategy_maxdd": -0.08514,
-            "exposure": 1
-          },
-          "3y": {
-            "strategy_return": 0.27419,
-            "buy_hold_return": 0.27419,
-            "strategy_maxdd": -0.1478,
             "exposure": 1
           }
         }
@@ -1485,7 +1368,7 @@
       "ticker": "IAPD.MI",
       "name": "iShares Asia Pacific Dividend UCITS ETF",
       "category": "HIGH_DIVIDEND",
-      "last_price": 26.895,
+      "last_price": 27.155,
       "data_quality": {
         "removed_outlier_sessions": 0,
         "dates": []
@@ -1495,103 +1378,103 @@
         "KAMA Cloud": 0,
         "Ibrida": 0
       },
-      "kama_fast": 27.422,
-      "kama_slow": 27.9313,
+      "kama_fast": 27.6919,
+      "kama_slow": 27.9797,
       "metrics": {
         "Kamal5": {
           "6m": {
             "strategy_return": 0.0509,
-            "buy_hold_return": 0.03686,
-            "excess": 0.01404,
+            "buy_hold_return": 0.0417,
+            "excess": 0.0092,
             "strategy_maxdd": -0.04385,
-            "buy_hold_maxdd": -0.06566,
-            "exposure": 0.5918
+            "buy_hold_maxdd": -0.05715,
+            "exposure": 0.5923
           },
           "1y": {
-            "strategy_return": 0.10354,
-            "buy_hold_return": 0.1817,
-            "excess": -0.07816,
+            "strategy_return": 0.10244,
+            "buy_hold_return": 0.19337,
+            "excess": -0.09094,
             "strategy_maxdd": -0.08895,
-            "buy_hold_maxdd": -0.06566,
-            "exposure": 0.5918
+            "buy_hold_maxdd": -0.06151,
+            "exposure": 0.5923
           },
           "3y": {
-            "strategy_return": 0.17184,
-            "buy_hold_return": 0.54011,
-            "excess": -0.36826,
+            "strategy_return": 0.17777,
+            "buy_hold_return": 0.56286,
+            "excess": -0.38509,
             "strategy_maxdd": -0.12429,
             "buy_hold_maxdd": -0.20161,
-            "exposure": 0.5918
+            "exposure": 0.5923
           }
         },
         "KAMA Cloud": {
           "6m": {
             "strategy_return": -0.03756,
-            "buy_hold_return": 0.03686,
-            "excess": -0.07442,
+            "buy_hold_return": 0.0417,
+            "excess": -0.07926,
             "strategy_maxdd": -0.08669,
-            "buy_hold_maxdd": -0.06566,
-            "exposure": 0.5051
+            "buy_hold_maxdd": -0.05715,
+            "exposure": 0.5055
           },
           "1y": {
-            "strategy_return": 0.03574,
-            "buy_hold_return": 0.1817,
-            "excess": -0.14596,
+            "strategy_return": 0.0347,
+            "buy_hold_return": 0.19337,
+            "excess": -0.15867,
             "strategy_maxdd": -0.09622,
-            "buy_hold_maxdd": -0.06566,
-            "exposure": 0.5051
+            "buy_hold_maxdd": -0.06151,
+            "exposure": 0.5055
           },
           "3y": {
-            "strategy_return": 0.05089,
-            "buy_hold_return": 0.54011,
-            "excess": -0.48922,
+            "strategy_return": 0.0562,
+            "buy_hold_return": 0.56286,
+            "excess": -0.50666,
             "strategy_maxdd": -0.09622,
             "buy_hold_maxdd": -0.20161,
-            "exposure": 0.5051
+            "exposure": 0.5055
           }
         },
         "Ibrida": {
           "6m": {
             "strategy_return": -0.04072,
-            "buy_hold_return": 0.03686,
-            "excess": -0.07758,
+            "buy_hold_return": 0.0417,
+            "excess": -0.08242,
             "strategy_maxdd": -0.08968,
-            "buy_hold_maxdd": -0.06566,
-            "exposure": 0.4161
+            "buy_hold_maxdd": -0.05715,
+            "exposure": 0.4164
           },
           "1y": {
-            "strategy_return": 0.02202,
-            "buy_hold_return": 0.1817,
-            "excess": -0.15968,
+            "strategy_return": 0.021,
+            "buy_hold_return": 0.19337,
+            "excess": -0.17238,
             "strategy_maxdd": -0.10425,
-            "buy_hold_maxdd": -0.06566,
-            "exposure": 0.4161
+            "buy_hold_maxdd": -0.06151,
+            "exposure": 0.4164
           },
           "3y": {
-            "strategy_return": 0.01229,
-            "buy_hold_return": 0.54011,
-            "excess": -0.52781,
+            "strategy_return": 0.01741,
+            "buy_hold_return": 0.56286,
+            "excess": -0.54545,
             "strategy_maxdd": -0.10469,
             "buy_hold_maxdd": -0.20161,
-            "exposure": 0.4161
+            "exposure": 0.4164
           }
         },
         "Buy & Hold": {
           "6m": {
-            "strategy_return": 0.03686,
-            "buy_hold_return": 0.03686,
-            "strategy_maxdd": -0.06566,
+            "strategy_return": 0.0417,
+            "buy_hold_return": 0.0417,
+            "strategy_maxdd": -0.05715,
             "exposure": 1
           },
           "1y": {
-            "strategy_return": 0.1817,
-            "buy_hold_return": 0.1817,
-            "strategy_maxdd": -0.06566,
+            "strategy_return": 0.19337,
+            "buy_hold_return": 0.19337,
+            "strategy_maxdd": -0.06151,
             "exposure": 1
           },
           "3y": {
-            "strategy_return": 0.54011,
-            "buy_hold_return": 0.54011,
+            "strategy_return": 0.56286,
+            "buy_hold_return": 0.56286,
             "strategy_maxdd": -0.20161,
             "exposure": 1
           }
@@ -1602,113 +1485,113 @@
       "ticker": "QDVB.DE",
       "name": "iShares Edge MSCI USA Quality Factor UCITS ETF",
       "category": "QUALITY",
-      "last_price": 16.592,
+      "last_price": 16.212,
       "data_quality": {
         "removed_outlier_sessions": 0,
         "dates": []
       },
       "signals": {
-        "Kamal5": 1,
+        "Kamal5": 0,
         "KAMA Cloud": 0,
         "Ibrida": 0
       },
-      "kama_fast": 16.5084,
-      "kama_slow": 16.7902,
+      "kama_fast": 16.5028,
+      "kama_slow": 16.7916,
       "metrics": {
         "Kamal5": {
           "6m": {
-            "strategy_return": -0.04192,
-            "buy_hold_return": 0.04195,
-            "excess": -0.08387,
+            "strategy_return": -0.04287,
+            "buy_hold_return": 0.02829,
+            "excess": -0.07116,
             "strategy_maxdd": -0.07801,
             "buy_hold_maxdd": -0.06176,
-            "exposure": 0.5813
+            "exposure": 0.5818
           },
           "1y": {
             "strategy_return": -0.01278,
-            "buy_hold_return": 0.17841,
-            "excess": -0.19119,
+            "buy_hold_return": 0.14735,
+            "excess": -0.16012,
             "strategy_maxdd": -0.07801,
             "buy_hold_maxdd": -0.0674,
-            "exposure": 0.5813
+            "exposure": 0.5818
           },
           "3y": {
-            "strategy_return": 0.0679,
-            "buy_hold_return": 0.50699,
-            "excess": -0.43909,
+            "strategy_return": 0.05734,
+            "buy_hold_return": 0.45791,
+            "excess": -0.40058,
             "strategy_maxdd": -0.12369,
             "buy_hold_maxdd": -0.22656,
-            "exposure": 0.5813
+            "exposure": 0.5818
           }
         },
         "KAMA Cloud": {
           "6m": {
             "strategy_return": -0.058,
-            "buy_hold_return": 0.04195,
-            "excess": -0.09995,
+            "buy_hold_return": 0.02829,
+            "excess": -0.08629,
             "strategy_maxdd": -0.07867,
             "buy_hold_maxdd": -0.06176,
-            "exposure": 0.4438
+            "exposure": 0.4442
           },
           "1y": {
             "strategy_return": -0.03636,
-            "buy_hold_return": 0.17841,
-            "excess": -0.21477,
+            "buy_hold_return": 0.14735,
+            "excess": -0.1837,
             "strategy_maxdd": -0.07867,
             "buy_hold_maxdd": -0.0674,
-            "exposure": 0.4438
+            "exposure": 0.4442
           },
           "3y": {
-            "strategy_return": 0.03299,
-            "buy_hold_return": 0.50699,
-            "excess": -0.474,
+            "strategy_return": 0.02277,
+            "buy_hold_return": 0.45791,
+            "excess": -0.43514,
             "strategy_maxdd": -0.08516,
             "buy_hold_maxdd": -0.22656,
-            "exposure": 0.4438
+            "exposure": 0.4442
           }
         },
         "Ibrida": {
           "6m": {
             "strategy_return": -0.04435,
-            "buy_hold_return": 0.04195,
-            "excess": -0.08629,
+            "buy_hold_return": 0.02829,
+            "excess": -0.07263,
             "strategy_maxdd": -0.07867,
             "buy_hold_maxdd": -0.06176,
-            "exposure": 0.3802
+            "exposure": 0.3805
           },
           "1y": {
             "strategy_return": -0.04989,
-            "buy_hold_return": 0.17841,
-            "excess": -0.2283,
+            "buy_hold_return": 0.14735,
+            "excess": -0.19723,
             "strategy_maxdd": -0.07867,
             "buy_hold_maxdd": -0.0674,
-            "exposure": 0.3802
+            "exposure": 0.3805
           },
           "3y": {
-            "strategy_return": 0.0044,
-            "buy_hold_return": 0.50699,
-            "excess": -0.5026,
+            "strategy_return": -0.00554,
+            "buy_hold_return": 0.45791,
+            "excess": -0.46345,
             "strategy_maxdd": -0.11263,
             "buy_hold_maxdd": -0.22656,
-            "exposure": 0.3802
+            "exposure": 0.3805
           }
         },
         "Buy & Hold": {
           "6m": {
-            "strategy_return": 0.04195,
-            "buy_hold_return": 0.04195,
+            "strategy_return": 0.02829,
+            "buy_hold_return": 0.02829,
             "strategy_maxdd": -0.06176,
             "exposure": 1
           },
           "1y": {
-            "strategy_return": 0.17841,
-            "buy_hold_return": 0.17841,
+            "strategy_return": 0.14735,
+            "buy_hold_return": 0.14735,
             "strategy_maxdd": -0.0674,
             "exposure": 1
           },
           "3y": {
-            "strategy_return": 0.50699,
-            "buy_hold_return": 0.50699,
+            "strategy_return": 0.45791,
+            "buy_hold_return": 0.45791,
             "strategy_maxdd": -0.22656,
             "exposure": 1
           }
@@ -1719,7 +1602,7 @@
       "ticker": "XDEQ.MI",
       "name": "Xtrackers MSCI World Quality UCITS ETF 1C",
       "category": "QUALITY",
-      "last_price": 80.09,
+      "last_price": 78.39,
       "data_quality": {
         "removed_outlier_sessions": 0,
         "dates": []
@@ -1729,103 +1612,103 @@
         "KAMA Cloud": 0,
         "Ibrida": 0
       },
-      "kama_fast": 79.6034,
-      "kama_slow": 81.1944,
+      "kama_fast": 79.5543,
+      "kama_slow": 81.2047,
       "metrics": {
         "Kamal5": {
           "6m": {
-            "strategy_return": -0.01988,
-            "buy_hold_return": 0.03757,
-            "excess": -0.05745,
+            "strategy_return": -0.02086,
+            "buy_hold_return": 0.0231,
+            "excess": -0.04396,
             "strategy_maxdd": -0.06846,
             "buy_hold_maxdd": -0.06028,
-            "exposure": 0.5902
+            "exposure": 0.5907
           },
           "1y": {
             "strategy_return": 0.06244,
-            "buy_hold_return": 0.17365,
-            "excess": -0.11121,
+            "buy_hold_return": 0.14689,
+            "excess": -0.08445,
             "strategy_maxdd": -0.06846,
             "buy_hold_maxdd": -0.06303,
-            "exposure": 0.5902
+            "exposure": 0.5907
           },
           "3y": {
-            "strategy_return": 0.2049,
-            "buy_hold_return": 0.46524,
-            "excess": -0.26034,
+            "strategy_return": 0.20689,
+            "buy_hold_return": 0.4365,
+            "excess": -0.22962,
             "strategy_maxdd": -0.09547,
             "buy_hold_maxdd": -0.20589,
-            "exposure": 0.5902
+            "exposure": 0.5907
           }
         },
         "KAMA Cloud": {
           "6m": {
-            "strategy_return": -0.05892,
-            "buy_hold_return": 0.03757,
-            "excess": -0.09648,
+            "strategy_return": -0.05191,
+            "buy_hold_return": 0.0231,
+            "excess": -0.07502,
             "strategy_maxdd": -0.0899,
             "buy_hold_maxdd": -0.06028,
-            "exposure": 0.4515
+            "exposure": 0.4519
           },
           "1y": {
             "strategy_return": -0.01627,
-            "buy_hold_return": 0.17365,
-            "excess": -0.18992,
+            "buy_hold_return": 0.14689,
+            "excess": -0.16316,
             "strategy_maxdd": -0.0899,
             "buy_hold_maxdd": -0.06303,
-            "exposure": 0.4515
+            "exposure": 0.4519
           },
           "3y": {
-            "strategy_return": 0.02339,
-            "buy_hold_return": 0.46524,
-            "excess": -0.44185,
+            "strategy_return": 0.02508,
+            "buy_hold_return": 0.4365,
+            "excess": -0.41142,
             "strategy_maxdd": -0.0899,
             "buy_hold_maxdd": -0.20589,
-            "exposure": 0.4515
+            "exposure": 0.4519
           }
         },
         "Ibrida": {
           "6m": {
-            "strategy_return": -0.05924,
-            "buy_hold_return": 0.03757,
-            "excess": -0.09681,
+            "strategy_return": -0.06018,
+            "buy_hold_return": 0.0231,
+            "excess": -0.08328,
             "strategy_maxdd": -0.08093,
             "buy_hold_maxdd": -0.06028,
-            "exposure": 0.3916
+            "exposure": 0.392
           },
           "1y": {
             "strategy_return": -0.01161,
-            "buy_hold_return": 0.17365,
-            "excess": -0.18527,
+            "buy_hold_return": 0.14689,
+            "excess": -0.1585,
             "strategy_maxdd": -0.08093,
             "buy_hold_maxdd": -0.06303,
-            "exposure": 0.3916
+            "exposure": 0.392
           },
           "3y": {
-            "strategy_return": 0.02217,
-            "buy_hold_return": 0.46524,
-            "excess": -0.44307,
+            "strategy_return": 0.02386,
+            "buy_hold_return": 0.4365,
+            "excess": -0.41265,
             "strategy_maxdd": -0.08466,
             "buy_hold_maxdd": -0.20589,
-            "exposure": 0.3916
+            "exposure": 0.392
           }
         },
         "Buy & Hold": {
           "6m": {
-            "strategy_return": 0.03757,
-            "buy_hold_return": 0.03757,
+            "strategy_return": 0.0231,
+            "buy_hold_return": 0.0231,
             "strategy_maxdd": -0.06028,
             "exposure": 1
           },
           "1y": {
-            "strategy_return": 0.17365,
-            "buy_hold_return": 0.17365,
+            "strategy_return": 0.14689,
+            "buy_hold_return": 0.14689,
             "strategy_maxdd": -0.06303,
             "exposure": 1
           },
           "3y": {
-            "strategy_return": 0.46524,
-            "buy_hold_return": 0.46524,
+            "strategy_return": 0.4365,
+            "buy_hold_return": 0.4365,
             "strategy_maxdd": -0.20589,
             "exposure": 1
           }
@@ -1836,7 +1719,7 @@
       "ticker": "QCEU.MI",
       "name": "Amundi MSCI Europe Quality Factor UCITS ETF EUR Acc",
       "category": "QUALITY",
-      "last_price": 126.2,
+      "last_price": 125.68,
       "data_quality": {
         "removed_outlier_sessions": 0,
         "dates": []
@@ -1846,103 +1729,103 @@
         "KAMA Cloud": 0,
         "Ibrida": 0
       },
-      "kama_fast": 127.9856,
-      "kama_slow": 127.4426,
+      "kama_fast": 128.5361,
+      "kama_slow": 127.4637,
       "metrics": {
         "Kamal5": {
           "6m": {
-            "strategy_return": 0.04585,
-            "buy_hold_return": 0.02418,
-            "excess": 0.02166,
+            "strategy_return": 0.0448,
+            "buy_hold_return": 0.02983,
+            "excess": 0.01498,
             "strategy_maxdd": -0.03944,
             "buy_hold_maxdd": -0.05479,
-            "exposure": 0.5591
+            "exposure": 0.5596
           },
           "1y": {
-            "strategy_return": 0.14774,
-            "buy_hold_return": 0.10935,
-            "excess": 0.03839,
+            "strategy_return": 0.14232,
+            "buy_hold_return": 0.09956,
+            "excess": 0.04276,
             "strategy_maxdd": -0.05015,
             "buy_hold_maxdd": -0.10683,
-            "exposure": 0.5591
+            "exposure": 0.5596
           },
           "3y": {
-            "strategy_return": 0.11086,
-            "buy_hold_return": 0.2293,
-            "excess": -0.11844,
+            "strategy_return": 0.10504,
+            "buy_hold_return": 0.21783,
+            "excess": -0.11279,
             "strategy_maxdd": -0.10598,
             "buy_hold_maxdd": -0.16376,
-            "exposure": 0.5591
+            "exposure": 0.5596
           }
         },
         "KAMA Cloud": {
           "6m": {
-            "strategy_return": -0.00796,
-            "buy_hold_return": 0.02418,
-            "excess": -0.03214,
+            "strategy_return": 0.00164,
+            "buy_hold_return": 0.02983,
+            "excess": -0.02819,
             "strategy_maxdd": -0.04302,
             "buy_hold_maxdd": -0.05479,
-            "exposure": 0.3896
+            "exposure": 0.3899
           },
           "1y": {
-            "strategy_return": -0.02873,
-            "buy_hold_return": 0.10935,
-            "excess": -0.13809,
+            "strategy_return": -0.03332,
+            "buy_hold_return": 0.09956,
+            "excess": -0.13288,
             "strategy_maxdd": -0.09766,
             "buy_hold_maxdd": -0.10683,
-            "exposure": 0.3896
+            "exposure": 0.3899
           },
           "3y": {
-            "strategy_return": -0.03419,
-            "buy_hold_return": 0.2293,
-            "excess": -0.26349,
+            "strategy_return": -0.03925,
+            "buy_hold_return": 0.21783,
+            "excess": -0.25708,
             "strategy_maxdd": -0.09766,
             "buy_hold_maxdd": -0.16376,
-            "exposure": 0.3896
+            "exposure": 0.3899
           }
         },
         "Ibrida": {
           "6m": {
-            "strategy_return": -0.00804,
-            "buy_hold_return": 0.02418,
-            "excess": -0.03223,
+            "strategy_return": -0.00904,
+            "buy_hold_return": 0.02983,
+            "excess": -0.03886,
             "strategy_maxdd": -0.03949,
             "buy_hold_maxdd": -0.05479,
-            "exposure": 0.3289
+            "exposure": 0.3291
           },
           "1y": {
-            "strategy_return": -0.01293,
-            "buy_hold_return": 0.10935,
-            "excess": -0.12228,
+            "strategy_return": -0.01759,
+            "buy_hold_return": 0.09956,
+            "excess": -0.11715,
             "strategy_maxdd": -0.08786,
             "buy_hold_maxdd": -0.10683,
-            "exposure": 0.3289
+            "exposure": 0.3291
           },
           "3y": {
-            "strategy_return": -0.03184,
-            "buy_hold_return": 0.2293,
-            "excess": -0.26114,
+            "strategy_return": -0.03691,
+            "buy_hold_return": 0.21783,
+            "excess": -0.25474,
             "strategy_maxdd": -0.0907,
             "buy_hold_maxdd": -0.16376,
-            "exposure": 0.3289
+            "exposure": 0.3291
           }
         },
         "Buy & Hold": {
           "6m": {
-            "strategy_return": 0.02418,
-            "buy_hold_return": 0.02418,
+            "strategy_return": 0.02983,
+            "buy_hold_return": 0.02983,
             "strategy_maxdd": -0.05479,
             "exposure": 1
           },
           "1y": {
-            "strategy_return": 0.10935,
-            "buy_hold_return": 0.10935,
+            "strategy_return": 0.09956,
+            "buy_hold_return": 0.09956,
             "strategy_maxdd": -0.10683,
             "exposure": 1
           },
           "3y": {
-            "strategy_return": 0.2293,
-            "buy_hold_return": 0.2293,
+            "strategy_return": 0.21783,
+            "buy_hold_return": 0.21783,
             "strategy_maxdd": -0.16376,
             "exposure": 1
           }
@@ -1953,113 +1836,113 @@
       "ticker": "QDVI.DE",
       "name": "iShares Edge MSCI USA Value Factor UCITS ETF",
       "category": "VALUE",
-      "last_price": 16.33,
+      "last_price": 15.926,
       "data_quality": {
         "removed_outlier_sessions": 0,
         "dates": []
       },
       "signals": {
-        "Kamal5": 1,
+        "Kamal5": 0,
         "KAMA Cloud": 0,
         "Ibrida": 0
       },
-      "kama_fast": 16.0905,
-      "kama_slow": 16.0956,
+      "kama_fast": 16.0865,
+      "kama_slow": 16.0933,
       "metrics": {
         "Kamal5": {
           "6m": {
-            "strategy_return": -0.10917,
-            "buy_hold_return": -0.01662,
-            "excess": -0.09255,
+            "strategy_return": -0.11195,
+            "buy_hold_return": -0.04394,
+            "excess": -0.06801,
             "strategy_maxdd": -0.14082,
             "buy_hold_maxdd": -0.12343,
-            "exposure": 0.5797
+            "exposure": 0.5802
           },
           "1y": {
-            "strategy_return": 0.18946,
-            "buy_hold_return": 0.50841,
-            "excess": -0.31895,
+            "strategy_return": 0.18827,
+            "buy_hold_return": 0.46191,
+            "excess": -0.27364,
             "strategy_maxdd": -0.14082,
             "buy_hold_maxdd": -0.12343,
-            "exposure": 0.5797
+            "exposure": 0.5802
           },
           "3y": {
-            "strategy_return": 0.45828,
-            "buy_hold_return": 0.98059,
-            "excess": -0.52232,
+            "strategy_return": 0.44513,
+            "buy_hold_return": 0.91418,
+            "excess": -0.46905,
             "strategy_maxdd": -0.14082,
             "buy_hold_maxdd": -0.23098,
-            "exposure": 0.5797
+            "exposure": 0.5802
           }
         },
         "KAMA Cloud": {
           "6m": {
-            "strategy_return": -0.0996,
-            "buy_hold_return": -0.01662,
-            "excess": -0.08298,
+            "strategy_return": -0.10241,
+            "buy_hold_return": -0.04394,
+            "excess": -0.05847,
             "strategy_maxdd": -0.12633,
             "buy_hold_maxdd": -0.12343,
-            "exposure": 0.4163
+            "exposure": 0.4167
           },
           "1y": {
-            "strategy_return": 0.0688,
-            "buy_hold_return": 0.50841,
-            "excess": -0.43961,
+            "strategy_return": 0.06773,
+            "buy_hold_return": 0.46191,
+            "excess": -0.39418,
             "strategy_maxdd": -0.12633,
             "buy_hold_maxdd": -0.12343,
-            "exposure": 0.4163
+            "exposure": 0.4167
           },
           "3y": {
-            "strategy_return": 0.23195,
-            "buy_hold_return": 0.98059,
-            "excess": -0.74865,
+            "strategy_return": 0.22084,
+            "buy_hold_return": 0.91418,
+            "excess": -0.69334,
             "strategy_maxdd": -0.12633,
             "buy_hold_maxdd": -0.23098,
-            "exposure": 0.4163
+            "exposure": 0.4167
           }
         },
         "Ibrida": {
           "6m": {
-            "strategy_return": -0.06673,
-            "buy_hold_return": -0.01662,
-            "excess": -0.05011,
+            "strategy_return": -0.06964,
+            "buy_hold_return": -0.04394,
+            "excess": -0.0257,
             "strategy_maxdd": -0.09443,
             "buy_hold_maxdd": -0.12343,
-            "exposure": 0.3456
+            "exposure": 0.3459
           },
           "1y": {
-            "strategy_return": 0.12276,
-            "buy_hold_return": 0.50841,
-            "excess": -0.38565,
+            "strategy_return": 0.12163,
+            "buy_hold_return": 0.46191,
+            "excess": -0.34027,
             "strategy_maxdd": -0.10914,
             "buy_hold_maxdd": -0.12343,
-            "exposure": 0.3456
+            "exposure": 0.3459
           },
           "3y": {
-            "strategy_return": 0.21984,
-            "buy_hold_return": 0.98059,
-            "excess": -0.76075,
+            "strategy_return": 0.20885,
+            "buy_hold_return": 0.91418,
+            "excess": -0.70534,
             "strategy_maxdd": -0.10914,
             "buy_hold_maxdd": -0.23098,
-            "exposure": 0.3456
+            "exposure": 0.3459
           }
         },
         "Buy & Hold": {
           "6m": {
-            "strategy_return": -0.01662,
-            "buy_hold_return": -0.01662,
+            "strategy_return": -0.04394,
+            "buy_hold_return": -0.04394,
             "strategy_maxdd": -0.12343,
             "exposure": 1
           },
           "1y": {
-            "strategy_return": 0.50841,
-            "buy_hold_return": 0.50841,
+            "strategy_return": 0.46191,
+            "buy_hold_return": 0.46191,
             "strategy_maxdd": -0.12343,
             "exposure": 1
           },
           "3y": {
-            "strategy_return": 0.98059,
-            "buy_hold_return": 0.98059,
+            "strategy_return": 0.91418,
+            "buy_hold_return": 0.91418,
             "strategy_maxdd": -0.23098,
             "exposure": 1
           }
@@ -2070,7 +1953,7 @@
       "ticker": "VCEU.MI",
       "name": "Amundi MSCI Europe Value Factor UCITS ETF EUR Acc",
       "category": "VALUE",
-      "last_price": 466.05,
+      "last_price": 463.2,
       "data_quality": {
         "removed_outlier_sessions": 0,
         "dates": []
@@ -2080,103 +1963,103 @@
         "KAMA Cloud": 0,
         "Ibrida": 0
       },
-      "kama_fast": 472.928,
-      "kama_slow": 477.4561,
+      "kama_fast": 474.7494,
+      "kama_slow": 477.8499,
       "metrics": {
         "Kamal5": {
           "6m": {
-            "strategy_return": 0.04099,
-            "buy_hold_return": 0.03029,
-            "excess": 0.0107,
+            "strategy_return": 0.0426,
+            "buy_hold_return": 0.02557,
+            "excess": 0.01703,
             "strategy_maxdd": -0.05234,
             "buy_hold_maxdd": -0.05978,
-            "exposure": 0.621
+            "exposure": 0.6215
           },
           "1y": {
-            "strategy_return": 0.12872,
-            "buy_hold_return": 0.16207,
-            "excess": -0.03335,
+            "strategy_return": 0.13211,
+            "buy_hold_return": 0.15843,
+            "excess": -0.02633,
             "strategy_maxdd": -0.05234,
             "buy_hold_maxdd": -0.08474,
-            "exposure": 0.621
+            "exposure": 0.6215
           },
           "3y": {
-            "strategy_return": 0.52558,
-            "buy_hold_return": 0.66565,
-            "excess": -0.14007,
+            "strategy_return": 0.52968,
+            "buy_hold_return": 0.65992,
+            "excess": -0.13023,
             "strategy_maxdd": -0.05234,
             "buy_hold_maxdd": -0.14994,
-            "exposure": 0.621
+            "exposure": 0.6215
           }
         },
         "KAMA Cloud": {
           "6m": {
-            "strategy_return": -0.00204,
-            "buy_hold_return": 0.03029,
-            "excess": -0.03233,
+            "strategy_return": -0.0005,
+            "buy_hold_return": 0.02557,
+            "excess": -0.02607,
             "strategy_maxdd": -0.06716,
             "buy_hold_maxdd": -0.05978,
-            "exposure": 0.4523
+            "exposure": 0.4527
           },
           "1y": {
-            "strategy_return": -0.02308,
-            "buy_hold_return": 0.16207,
-            "excess": -0.18516,
+            "strategy_return": -0.02015,
+            "buy_hold_return": 0.15843,
+            "excess": -0.17859,
             "strategy_maxdd": -0.10577,
             "buy_hold_maxdd": -0.08474,
-            "exposure": 0.4523
+            "exposure": 0.4527
           },
           "3y": {
-            "strategy_return": 0.11944,
-            "buy_hold_return": 0.66565,
-            "excess": -0.54621,
+            "strategy_return": 0.12245,
+            "buy_hold_return": 0.65992,
+            "excess": -0.53747,
             "strategy_maxdd": -0.10577,
             "buy_hold_maxdd": -0.14994,
-            "exposure": 0.4523
+            "exposure": 0.4527
           }
         },
         "Ibrida": {
           "6m": {
-            "strategy_return": 0.01047,
-            "buy_hold_return": 0.03029,
-            "excess": -0.01981,
+            "strategy_return": 0.01204,
+            "buy_hold_return": 0.02557,
+            "excess": -0.01354,
             "strategy_maxdd": -0.05389,
             "buy_hold_maxdd": -0.05978,
-            "exposure": 0.4011
+            "exposure": 0.4014
           },
           "1y": {
-            "strategy_return": 0.02031,
-            "buy_hold_return": 0.16207,
-            "excess": -0.14176,
+            "strategy_return": 0.02337,
+            "buy_hold_return": 0.15843,
+            "excess": -0.13506,
             "strategy_maxdd": -0.07034,
             "buy_hold_maxdd": -0.08474,
-            "exposure": 0.4011
+            "exposure": 0.4014
           },
           "3y": {
-            "strategy_return": 0.21106,
-            "buy_hold_return": 0.66565,
-            "excess": -0.45459,
+            "strategy_return": 0.21432,
+            "buy_hold_return": 0.65992,
+            "excess": -0.4456,
             "strategy_maxdd": -0.07034,
             "buy_hold_maxdd": -0.14994,
-            "exposure": 0.4011
+            "exposure": 0.4014
           }
         },
         "Buy & Hold": {
           "6m": {
-            "strategy_return": 0.03029,
-            "buy_hold_return": 0.03029,
+            "strategy_return": 0.02557,
+            "buy_hold_return": 0.02557,
             "strategy_maxdd": -0.05978,
             "exposure": 1
           },
           "1y": {
-            "strategy_return": 0.16207,
-            "buy_hold_return": 0.16207,
+            "strategy_return": 0.15843,
+            "buy_hold_return": 0.15843,
             "strategy_maxdd": -0.08474,
             "exposure": 1
           },
           "3y": {
-            "strategy_return": 0.66565,
-            "buy_hold_return": 0.66565,
+            "strategy_return": 0.65992,
+            "buy_hold_return": 0.65992,
             "strategy_maxdd": -0.14994,
             "exposure": 1
           }
