@@ -4,7 +4,7 @@
   "method": "RRG public approximation",
   "window_weeks": 26,
   "tail_weeks": 8,
-  "updated": "2026-12-20T15:31:18.421870+00:00",
+  "updated": "2026-12-21T00:53:08.457365+00:00",
   "disclaimer": "Approssimazione pubblica: non coincide con gli indicatori proprietari JdK. Dati adjusted close; nessun valore se la serie è insufficiente.",
   "assets": [
     {
@@ -286,53 +286,6 @@
           "date": "2026-12-18",
           "x": 99.617,
           "y": 102.734
-        }
-      ]
-    },
-    {
-      "ticker": "IAPD.MI",
-      "label": "High Dividend · Asia Pacific",
-      "quadrant": "Lagging",
-      "trail": [
-        {
-          "date": "2026-10-30",
-          "x": 100.319,
-          "y": 101.401
-        },
-        {
-          "date": "2026-11-06",
-          "x": 101.274,
-          "y": 102.5
-        },
-        {
-          "date": "2026-11-13",
-          "x": 101.245,
-          "y": 101.911
-        },
-        {
-          "date": "2026-11-20",
-          "x": 101.513,
-          "y": 101.681
-        },
-        {
-          "date": "2026-11-27",
-          "x": 100.97,
-          "y": 100.488
-        },
-        {
-          "date": "2026-12-04",
-          "x": 100.953,
-          "y": 99.358
-        },
-        {
-          "date": "2026-12-11",
-          "x": 100.874,
-          "y": 99.245
-        },
-        {
-          "date": "2026-12-18",
-          "x": 99.963,
-          "y": 97.953
         }
       ]
     },
