@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:08:49.791202+00:00",
+  "updated": "2026-12-25T02:02:06.938455+00:00",
   "benchmark": "SWDA.MI",
   "transaction_cost": 0.001,
   "methodology": {
@@ -1516,7 +1516,7 @@
             "exposure": 0.5904
           },
           "3y": {
-            "strategy_return": 0.1684,
+            "strategy_return": 0.16841,
             "buy_hold_return": 0.59979,
             "excess": -0.43138,
             "strategy_maxdd": -0.12429,
