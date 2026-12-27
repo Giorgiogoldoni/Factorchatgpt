@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:08:27.269764+00:00",
+  "updated": "2026-12-27T16:53:06.825907+00:00",
   "benchmark": "SWDA.MI",
   "transaction_cost": 0.001,
   "methodology": {
@@ -1510,7 +1510,7 @@
           "1y": {
             "strategy_return": 0.10945,
             "buy_hold_return": 0.2236,
-            "excess": -0.11415,
+            "excess": -0.11416,
             "strategy_maxdd": -0.08895,
             "buy_hold_maxdd": -0.06151,
             "exposure": 0.5904
@@ -1710,6 +1710,123 @@
             "strategy_return": 0.55909,
             "buy_hold_return": 0.55909,
             "strategy_maxdd": -0.22656,
+            "exposure": 1
+          }
+        }
+      }
+    },
+    {
+      "ticker": "XDEQ.MI",
+      "name": "Xtrackers MSCI World Quality UCITS ETF 1C",
+      "category": "QUALITY",
+      "last_price": 82.37,
+      "data_quality": {
+        "removed_outlier_sessions": 0,
+        "dates": []
+      },
+      "signals": {
+        "Kamal5": 1,
+        "KAMA Cloud": 0,
+        "Ibrida": 0
+      },
+      "kama_fast": 79.702,
+      "kama_slow": 81.2098,
+      "metrics": {
+        "Kamal5": {
+          "6m": {
+            "strategy_return": -0.01403,
+            "buy_hold_return": 0.07016,
+            "excess": -0.08419,
+            "strategy_maxdd": -0.06846,
+            "buy_hold_maxdd": -0.06028,
+            "exposure": 0.5872
+          },
+          "1y": {
+            "strategy_return": 0.06878,
+            "buy_hold_return": 0.19204,
+            "excess": -0.12326,
+            "strategy_maxdd": -0.06846,
+            "buy_hold_maxdd": -0.06303,
+            "exposure": 0.5872
+          },
+          "3y": {
+            "strategy_return": 0.21811,
+            "buy_hold_return": 0.51443,
+            "excess": -0.29633,
+            "strategy_maxdd": -0.09547,
+            "buy_hold_maxdd": -0.20589,
+            "exposure": 0.5872
+          }
+        },
+        "KAMA Cloud": {
+          "6m": {
+            "strategy_return": -0.05623,
+            "buy_hold_return": 0.07016,
+            "excess": -0.12638,
+            "strategy_maxdd": -0.0899,
+            "buy_hold_maxdd": -0.06028,
+            "exposure": 0.4507
+          },
+          "1y": {
+            "strategy_return": -0.01627,
+            "buy_hold_return": 0.19204,
+            "excess": -0.20831,
+            "strategy_maxdd": -0.0899,
+            "buy_hold_maxdd": -0.06303,
+            "exposure": 0.4507
+          },
+          "3y": {
+            "strategy_return": 0.02847,
+            "buy_hold_return": 0.51443,
+            "excess": -0.48596,
+            "strategy_maxdd": -0.0899,
+            "buy_hold_maxdd": -0.20589,
+            "exposure": 0.4507
+          }
+        },
+        "Ibrida": {
+          "6m": {
+            "strategy_return": -0.05924,
+            "buy_hold_return": 0.07016,
+            "excess": -0.1294,
+            "strategy_maxdd": -0.08093,
+            "buy_hold_maxdd": -0.06028,
+            "exposure": 0.3915
+          },
+          "1y": {
+            "strategy_return": -0.01161,
+            "buy_hold_return": 0.19204,
+            "excess": -0.20365,
+            "strategy_maxdd": -0.08093,
+            "buy_hold_maxdd": -0.06303,
+            "exposure": 0.3915
+          },
+          "3y": {
+            "strategy_return": 0.02725,
+            "buy_hold_return": 0.51443,
+            "excess": -0.48719,
+            "strategy_maxdd": -0.08466,
+            "buy_hold_maxdd": -0.20589,
+            "exposure": 0.3915
+          }
+        },
+        "Buy & Hold": {
+          "6m": {
+            "strategy_return": 0.07016,
+            "buy_hold_return": 0.07016,
+            "strategy_maxdd": -0.06028,
+            "exposure": 1
+          },
+          "1y": {
+            "strategy_return": 0.19204,
+            "buy_hold_return": 0.19204,
+            "strategy_maxdd": -0.06303,
+            "exposure": 1
+          },
+          "3y": {
+            "strategy_return": 0.51443,
+            "buy_hold_return": 0.51443,
+            "strategy_maxdd": -0.20589,
             "exposure": 1
           }
         }
