@@ -4,56 +4,9 @@
   "method": "RRG public approximation",
   "window_weeks": 26,
   "tail_weeks": 8,
-  "updated": "2026-12-26T15:59:21.596852+00:00",
+  "updated": "2026-12-27T01:09:26.336560+00:00",
   "disclaimer": "Approssimazione pubblica: non coincide con gli indicatori proprietari JdK. Dati adjusted close; nessun valore se la serie è insufficiente.",
   "assets": [
-    {
-      "ticker": "IWMO.MI",
-      "label": "Momentum · World",
-      "quadrant": "Improving",
-      "trail": [
-        {
-          "date": "2026-11-06",
-          "x": 97.347,
-          "y": 97.626
-        },
-        {
-          "date": "2026-11-13",
-          "x": 97.555,
-          "y": 99.071
-        },
-        {
-          "date": "2026-11-20",
-          "x": 97.61,
-          "y": 100.101
-        },
-        {
-          "date": "2026-11-27",
-          "x": 97.812,
-          "y": 100.708
-        },
-        {
-          "date": "2026-12-04",
-          "x": 98.24,
-          "y": 101.583
-        },
-        {
-          "date": "2026-12-11",
-          "x": 98.509,
-          "y": 101.525
-        },
-        {
-          "date": "2026-12-18",
-          "x": 98.759,
-          "y": 101.602
-        },
-        {
-          "date": "2026-12-25",
-          "x": 98.768,
-          "y": 101.362
-        }
-      ]
-    },
     {
       "ticker": "IWVL.MI",
       "label": "Value · World",
