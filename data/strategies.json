@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:20:44.858554+00:00",
+  "updated": "2027-01-01T18:02:00.406818+00:00",
   "benchmark": "SWDA.MI",
   "transaction_cost": 0.001,
   "methodology": {
@@ -1537,15 +1537,15 @@
             "strategy_return": 0.02919,
             "buy_hold_return": 0.23564,
             "excess": -0.20645,
-            "strategy_maxdd": -0.09622,
+            "strategy_maxdd": -0.09623,
             "buy_hold_maxdd": -0.06151,
             "exposure": 0.502
           },
           "3y": {
-            "strategy_return": 0.03269,
+            "strategy_return": 0.03268,
             "buy_hold_return": 0.61288,
             "excess": -0.58019,
-            "strategy_maxdd": -0.09622,
+            "strategy_maxdd": -0.09623,
             "buy_hold_maxdd": -0.20161,
             "exposure": 0.502
           }
